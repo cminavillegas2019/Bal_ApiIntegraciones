@@ -1,0 +1,3 @@
+C:\Desarrollos cmina\Integraciones\ApiIntegraciones\Integraciones\publish\Integraciones.Domain.dll
+C:\Desarrollos cmina\Integraciones\ApiIntegraciones\Integraciones\publish\Integraciones.Domain.deps.json
+C:\Desarrollos cmina\Integraciones\ApiIntegraciones\Integraciones\publish\Integraciones.Domain.pdb

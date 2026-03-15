@@ -1,0 +1,12 @@
+C:\Desarrollos cmina\Integraciones\ApiIntegraciones\Integraciones.Domain\bin\Release\net8.0\Integraciones.Domain.deps.json
+C:\Desarrollos cmina\Integraciones\ApiIntegraciones\Integraciones.Domain\bin\Release\net8.0\Integraciones.Domain.dll
+C:\Desarrollos cmina\Integraciones\ApiIntegraciones\Integraciones.Domain\bin\Release\net8.0\Integraciones.Domain.pdb
+C:\Desarrollos cmina\Integraciones\ApiIntegraciones\Integraciones.Domain\obj\Release\net8.0\Integraciones.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Desarrollos cmina\Integraciones\ApiIntegraciones\Integraciones.Domain\obj\Release\net8.0\Integraciones.Domain.AssemblyInfoInputs.cache
+C:\Desarrollos cmina\Integraciones\ApiIntegraciones\Integraciones.Domain\obj\Release\net8.0\Integraciones.Domain.AssemblyInfo.cs
+C:\Desarrollos cmina\Integraciones\ApiIntegraciones\Integraciones.Domain\obj\Release\net8.0\Integraciones.Domain.csproj.CoreCompileInputs.cache
+C:\Desarrollos cmina\Integraciones\ApiIntegraciones\Integraciones.Domain\obj\Release\net8.0\Integraciones.Domain.sourcelink.json
+C:\Desarrollos cmina\Integraciones\ApiIntegraciones\Integraciones.Domain\obj\Release\net8.0\Integraciones.Domain.dll
+C:\Desarrollos cmina\Integraciones\ApiIntegraciones\Integraciones.Domain\obj\Release\net8.0\refint\Integraciones.Domain.dll
+C:\Desarrollos cmina\Integraciones\ApiIntegraciones\Integraciones.Domain\obj\Release\net8.0\Integraciones.Domain.pdb
+C:\Desarrollos cmina\Integraciones\ApiIntegraciones\Integraciones.Domain\obj\Release\net8.0\ref\Integraciones.Domain.dll

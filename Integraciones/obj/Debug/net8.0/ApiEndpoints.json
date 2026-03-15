@@ -1,0 +1,1129 @@
+[
+  {
+    "ContainingType": "Integraciones.Controllers.AlumnoController",
+    "Method": "Update",
+    "RelativePath": "api/Alumno/Actualiza/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "idAlumno",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "txtIdentificacion",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "txtNombre",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "txtApellidos",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "idInstitucion",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "NombreInstitucion",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "idRepresentante",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "NombreRepresentante",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "idCurso",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "DescripcionCurso",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "idParalelo",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "DescripcionParalelo",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "txtDireccion",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Latitud",
+        "Type": "System.Decimal",
+        "IsRequired": false
+      },
+      {
+        "Name": "Longitud",
+        "Type": "System.Decimal",
+        "IsRequired": false
+      },
+      {
+        "Name": "txtFoto",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "txtEstado",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      },
+      {
+        "Name": "fcFechaIngreso",
+        "Type": "System.Nullable\u00601[[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "txtUsuarioIngreso",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "fcFechaModifica",
+        "Type": "System.Nullable\u00601[[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "txtUsuarioModifica",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "FotoArchivo",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Integraciones.Controllers.AlumnoController",
+    "Method": "GetById",
+    "RelativePath": "api/Alumno/ConsultId/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Integraciones.Domain.Entities.AlumnoDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Integraciones.Controllers.AlumnoController",
+    "Method": "GetPorInstitucion",
+    "RelativePath": "api/Alumno/ConsultPorInstitucion/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Integraciones.Domain.Entities.AlumnoRutaSelectDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Integraciones.Controllers.AlumnoController",
+    "Method": "Create",
+    "RelativePath": "api/Alumno/Crear",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idAlumno",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "txtIdentificacion",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "txtNombre",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "txtApellidos",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "idInstitucion",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "NombreInstitucion",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "idRepresentante",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "NombreRepresentante",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "idCurso",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "DescripcionCurso",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "idParalelo",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "DescripcionParalelo",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "txtDireccion",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Latitud",
+        "Type": "System.Decimal",
+        "IsRequired": false
+      },
+      {
+        "Name": "Longitud",
+        "Type": "System.Decimal",
+        "IsRequired": false
+      },
+      {
+        "Name": "txtFoto",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "txtEstado",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      },
+      {
+        "Name": "fcFechaIngreso",
+        "Type": "System.Nullable\u00601[[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "txtUsuarioIngreso",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "fcFechaModifica",
+        "Type": "System.Nullable\u00601[[System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "txtUsuarioModifica",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "FotoArchivo",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Integraciones.Controllers.AlumnoController",
+    "Method": "Delete",
+    "RelativePath": "api/Alumno/Elimina/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Integraciones.Controllers.AlumnoController",
+    "Method": "GetAll",
+    "RelativePath": "api/Alumno/Listar",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "page",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "pageSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Integraciones.Application.DTOs.PagedResult\u00601[[Integraciones.Domain.Entities.AlumnoDto, Integraciones.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Integraciones.Controllers.AuthController",
+    "Method": "Login",
+    "RelativePath": "api/Auth/login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Integraciones.Application.DTOs.LoginRequestDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      },
+      {
+        "Type": "Microsoft.AspNetCore.Mvc.ProblemDetails",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 401
+      }
+    ]
+  },
+  {
+    "ContainingType": "Integraciones.Controllers.CarreraController",
+    "Method": "GetAll",
+    "RelativePath": "api/Carrera",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Integraciones.Controllers.CarreraController",
+    "Method": "Update",
+    "RelativePath": "api/Carrera/Actualizar/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "Integraciones.Domain.Entities.CabeceraCarreraDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Integraciones.Controllers.CarreraController",
+    "Method": "GetById",
+    "RelativePath": "api/Carrera/ConsultId/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Integraciones.Controllers.CarreraController",
+    "Method": "Create",
+    "RelativePath": "api/Carrera/Crear",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "Integraciones.Domain.Entities.CabeceraCarreraDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Integraciones.Controllers.CarreraController",
+    "Method": "Delete",
+    "RelativePath": "api/Carrera/Eliminar/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Integraciones.Controllers.CarreraController",
+    "Method": "GetPaged",
+    "RelativePath": "api/Carrera/Listar",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "page",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "pageSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Integraciones.Controllers.CursoController",
+    "Method": "Update",
+    "RelativePath": "api/Curso/Actualiza/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "Dto",
+        "Type": "Integraciones.Domain.Entities.CursoDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Integraciones.Controllers.CursoController",
+    "Method": "GetAllForCombo",
+    "RelativePath": "api/Curso/ComboCurso",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[Integraciones.Domain.Entities.CursoComboDto, Integraciones.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Integraciones.Controllers.CursoController",
+    "Method": "GetById",
+    "RelativePath": "api/Curso/ConsultId/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Integraciones.Domain.Entities.CursoComboDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Integraciones.Controllers.CursoController",
+    "Method": "Create",
+    "RelativePath": "api/Curso/CrearCurso",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Dto",
+        "Type": "Integraciones.Domain.Entities.CursoDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Integraciones.Controllers.CursoController",
+    "Method": "Delete",
+    "RelativePath": "api/Curso/Elimina/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Integraciones.Controllers.CursoController",
+    "Method": "GetAll",
+    "RelativePath": "api/Curso/ListaCurso",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "page",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "pageSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Integraciones.Application.DTOs.PagedResult\u00601[[Integraciones.Domain.Entities.CursoComboDto, Integraciones.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Integraciones.Controllers.InstitucionController",
+    "Method": "Update",
+    "RelativePath": "api/Institucion/Actualiza/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "Dto",
+        "Type": "Integraciones.Application.DTOs.InstitucionDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Integraciones.Controllers.InstitucionController",
+    "Method": "GetAllForCombo",
+    "RelativePath": "api/Institucion/ComboInstitucion",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[Integraciones.Application.DTOs.InstitucionComboDto, Integraciones.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Integraciones.Controllers.InstitucionController",
+    "Method": "GetById",
+    "RelativePath": "api/Institucion/ConsultId/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Integraciones.Application.DTOs.InstitucionDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Integraciones.Controllers.InstitucionController",
+    "Method": "Create",
+    "RelativePath": "api/Institucion/Crear",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Dto",
+        "Type": "Integraciones.Application.DTOs.InstitucionDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Integraciones.Controllers.InstitucionController",
+    "Method": "Delete",
+    "RelativePath": "api/Institucion/Elimina/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Integraciones.Controllers.InstitucionController",
+    "Method": "GetAll",
+    "RelativePath": "api/Institucion/ListaInstitucion",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "page",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "pageSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Integraciones.Application.DTOs.PagedResult\u00601[[Integraciones.Application.DTOs.InstitucionDto, Integraciones.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Integraciones.Controllers.ParaleloController",
+    "Method": "Update",
+    "RelativePath": "api/Paralelo/Actualiza/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "Dto",
+        "Type": "Integraciones.Domain.Entities.ParaleloDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Integraciones.Controllers.ParaleloController",
+    "Method": "GetAllForCombo",
+    "RelativePath": "api/Paralelo/ComboParalelo",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[Integraciones.Domain.Entities.ParaleloDto, Integraciones.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Integraciones.Controllers.ParaleloController",
+    "Method": "GetById",
+    "RelativePath": "api/Paralelo/ConsultId/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Integraciones.Domain.Entities.ParaleloDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Integraciones.Controllers.ParaleloController",
+    "Method": "Create",
+    "RelativePath": "api/Paralelo/CrearParalelo",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Dto",
+        "Type": "Integraciones.Domain.Entities.ParaleloDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Integraciones.Controllers.ParaleloController",
+    "Method": "Delete",
+    "RelativePath": "api/Paralelo/Elimina/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Integraciones.Controllers.ParaleloController",
+    "Method": "GetAll",
+    "RelativePath": "api/Paralelo/ListaParalelo",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "page",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "pageSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Integraciones.Application.DTOs.PagedResult\u00601[[Integraciones.Domain.Entities.ParaleloDto, Integraciones.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Integraciones.Controllers.RutaController",
+    "Method": "GetAll",
+    "RelativePath": "api/Ruta",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Integraciones.Controllers.RutaController",
+    "Method": "Update",
+    "RelativePath": "api/Ruta/Actualizar/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "Integraciones.Domain.Entities.RutaDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Integraciones.Controllers.RutaController",
+    "Method": "GetById",
+    "RelativePath": "api/Ruta/ConsultId/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Integraciones.Controllers.RutaController",
+    "Method": "Create",
+    "RelativePath": "api/Ruta/Crear",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "Integraciones.Domain.Entities.RutaDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Integraciones.Controllers.RutaController",
+    "Method": "Delete",
+    "RelativePath": "api/Ruta/Eliminar/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Integraciones.Controllers.RutaController",
+    "Method": "GetPaged",
+    "RelativePath": "api/Ruta/Listar",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "page",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "pageSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Integraciones.Controllers.UsuarioController",
+    "Method": "Update",
+    "RelativePath": "api/Usuario/ActualizaUsuario/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "Dto",
+        "Type": "Integraciones.Application.DTOs.UsuarioDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Integraciones.Controllers.UsuarioController",
+    "Method": "GetAllForComboUsuariRoles",
+    "RelativePath": "api/Usuario/ComboUsuariRoles/{rolCodigo}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "rolCodigo",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[Integraciones.Application.DTOs.UsuarioComboDto, Integraciones.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Integraciones.Controllers.UsuarioController",
+    "Method": "GetById",
+    "RelativePath": "api/Usuario/ConsultId/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Integraciones.Application.DTOs.UsuarioDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Integraciones.Controllers.UsuarioController",
+    "Method": "Create",
+    "RelativePath": "api/Usuario/CrearUsuario",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Dto",
+        "Type": "Integraciones.Application.DTOs.UsuarioDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Integraciones.Controllers.UsuarioController",
+    "Method": "GetAllForComboEstados",
+    "RelativePath": "api/Usuario/EstadosUsuarios",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[Integraciones.Application.DTOs.EstadoComboDto\u002BRolComboDto, Integraciones.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Integraciones.Controllers.UsuarioController",
+    "Method": "GetAll",
+    "RelativePath": "api/Usuario/ListaUsuarios",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "page",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "pageSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "Integraciones.Application.DTOs.PagedResult\u00601[[Integraciones.Application.DTOs.UsuarioDto, Integraciones.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Integraciones.Controllers.UsuarioController",
+    "Method": "GetAllForComboRoles",
+    "RelativePath": "api/Usuario/RolesUsuarios",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[Integraciones.Application.DTOs.EstadoComboDto\u002BRolComboDto, Integraciones.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  }
+]

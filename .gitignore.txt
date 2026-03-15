@@ -1,0 +1,33 @@
+# Carpetas de compilación
+bin/
+obj/
+publish/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Rider IDE
+.idea/
+
+# Paquetes NuGet
+*.nupkg
+*.snupkg
+packages/
+
+# Archivos generados por .NET
+*.dll
+*.exe
+*.pdb
+*.runtimeconfig.json
+*.deps.json
+*.cache
+
+# Logs y resultados de pruebas
+*.log
+TestResults/
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db

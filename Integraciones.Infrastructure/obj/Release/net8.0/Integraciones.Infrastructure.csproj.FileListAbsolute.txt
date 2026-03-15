@@ -1,0 +1,16 @@
+C:\Desarrollos cmina\Integraciones\ApiIntegraciones\Integraciones.Infrastructure\bin\Release\net8.0\Integraciones.Infrastructure.deps.json
+C:\Desarrollos cmina\Integraciones\ApiIntegraciones\Integraciones.Infrastructure\bin\Release\net8.0\Integraciones.Infrastructure.dll
+C:\Desarrollos cmina\Integraciones\ApiIntegraciones\Integraciones.Infrastructure\bin\Release\net8.0\Integraciones.Infrastructure.pdb
+C:\Desarrollos cmina\Integraciones\ApiIntegraciones\Integraciones.Infrastructure\bin\Release\net8.0\Integraciones.Domain.dll
+C:\Desarrollos cmina\Integraciones\ApiIntegraciones\Integraciones.Infrastructure\bin\Release\net8.0\Integraciones.Domain.pdb
+C:\Desarrollos cmina\Integraciones\ApiIntegraciones\Integraciones.Infrastructure\obj\Release\net8.0\Integraciones.Infrastructure.csproj.AssemblyReference.cache
+C:\Desarrollos cmina\Integraciones\ApiIntegraciones\Integraciones.Infrastructure\obj\Release\net8.0\Integraciones.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Desarrollos cmina\Integraciones\ApiIntegraciones\Integraciones.Infrastructure\obj\Release\net8.0\Integraciones.Infrastructure.AssemblyInfoInputs.cache
+C:\Desarrollos cmina\Integraciones\ApiIntegraciones\Integraciones.Infrastructure\obj\Release\net8.0\Integraciones.Infrastructure.AssemblyInfo.cs
+C:\Desarrollos cmina\Integraciones\ApiIntegraciones\Integraciones.Infrastructure\obj\Release\net8.0\Integraciones.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Desarrollos cmina\Integraciones\ApiIntegraciones\Integraciones.Infrastructure\obj\Release\net8.0\Integraciones.Infrastructure.sourcelink.json
+C:\Desarrollos cmina\Integraciones\ApiIntegraciones\Integraciones.Infrastructure\obj\Release\net8.0\Integrac.664FCDD6.Up2Date
+C:\Desarrollos cmina\Integraciones\ApiIntegraciones\Integraciones.Infrastructure\obj\Release\net8.0\Integraciones.Infrastructure.dll
+C:\Desarrollos cmina\Integraciones\ApiIntegraciones\Integraciones.Infrastructure\obj\Release\net8.0\refint\Integraciones.Infrastructure.dll
+C:\Desarrollos cmina\Integraciones\ApiIntegraciones\Integraciones.Infrastructure\obj\Release\net8.0\Integraciones.Infrastructure.pdb
+C:\Desarrollos cmina\Integraciones\ApiIntegraciones\Integraciones.Infrastructure\obj\Release\net8.0\ref\Integraciones.Infrastructure.dll

@@ -1,0 +1,525 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{61410E5D-AA73-42BF-AC3F-544AAC763DE7}|LocalizacionEC.csproj|C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{61410E5D-AA73-42BF-AC3F-544AAC763DE7}|LocalizacionEC.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61410E5D-AA73-42BF-AC3F-544AAC763DE7}|LocalizacionEC.csproj|C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61410E5D-AA73-42BF-AC3F-544AAC763DE7}|LocalizacionEC.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C712BA7D-1730-4EC7-B1A0-51D27CDEA87D}|..\\LocalizacionEC.Application\\LocalizacionEC.Application.csproj|C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC.Application\\DTOs\\LoginRequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9D3C523-36CF-4BCB-9FD4-2A0165CD0FA1}|..\\LocalizacionEC.Infrastructure\\LocalizacionEC.Infrastructure.csproj|c:\\desarrollos cmina\\api\\apilocalizacionec\\localizacionec.infrastructure\\auth\\jwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C712BA7D-1730-4EC7-B1A0-51D27CDEA87D}|..\\LocalizacionEC.Application\\LocalizacionEC.Application.csproj|C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC.Application\\DTOs\\Empresa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C712BA7D-1730-4EC7-B1A0-51D27CDEA87D}|..\\LocalizacionEC.Application\\LocalizacionEC.Application.csproj|C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC.Application\\DTOs\\LoginResponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C712BA7D-1730-4EC7-B1A0-51D27CDEA87D}|..\\LocalizacionEC.Application\\LocalizacionEC.Application.csproj|c:\\desarrollos cmina\\api\\apilocalizacionec\\localizacionec.application\\services\\facturaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61410E5D-AA73-42BF-AC3F-544AAC763DE7}|LocalizacionEC.csproj|C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC\\controllers\\facturacontrollercs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61410E5D-AA73-42BF-AC3F-544AAC763DE7}|LocalizacionEC.csproj|solutionrelative:controllers\\facturacontrollercs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C712BA7D-1730-4EC7-B1A0-51D27CDEA87D}|..\\LocalizacionEC.Application\\LocalizacionEC.Application.csproj|c:\\desarrollos cmina\\api\\apilocalizacionec\\localizacionec.application\\interfaces\\ifacturaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61410E5D-AA73-42BF-AC3F-544AAC763DE7}|LocalizacionEC.csproj|C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61410E5D-AA73-42BF-AC3F-544AAC763DE7}|LocalizacionEC.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CFD9EE3-394D-4C82-8F76-B10379C69EEC}|..\\LocalizacionEC.Domain\\LocalizacionEC.Domain.csproj|c:\\desarrollos cmina\\api\\apilocalizacionec\\localizacionec.domain\\entities\\factura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C712BA7D-1730-4EC7-B1A0-51D27CDEA87D}|..\\LocalizacionEC.Application\\LocalizacionEC.Application.csproj|c:\\desarrollos cmina\\api\\apilocalizacionec\\localizacionec.application\\dtos\\factura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9D3C523-36CF-4BCB-9FD4-2A0165CD0FA1}|..\\LocalizacionEC.Infrastructure\\LocalizacionEC.Infrastructure.csproj|c:\\desarrollos cmina\\api\\apilocalizacionec\\localizacionec.infrastructure\\persistence\\localizacioneccontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C712BA7D-1730-4EC7-B1A0-51D27CDEA87D}|..\\LocalizacionEC.Application\\LocalizacionEC.Application.csproj|c:\\desarrollos cmina\\api\\apilocalizacionec\\localizacionec.application\\dtos\\errordto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C712BA7D-1730-4EC7-B1A0-51D27CDEA87D}|..\\LocalizacionEC.Application\\LocalizacionEC.Application.csproj|c:\\desarrollos cmina\\api\\apilocalizacionec\\localizacionec.application\\dtos\\facturadetalle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C712BA7D-1730-4EC7-B1A0-51D27CDEA87D}|..\\LocalizacionEC.Application\\LocalizacionEC.Application.csproj|c:\\desarrollos cmina\\api\\apilocalizacionec\\localizacionec.application\\dtos\\facturapago.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9D3C523-36CF-4BCB-9FD4-2A0165CD0FA1}|..\\LocalizacionEC.Infrastructure\\LocalizacionEC.Infrastructure.csproj|c:\\desarrollos cmina\\api\\apilocalizacionec\\localizacionec.infrastructure\\interfaces\\ijwttokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CFD9EE3-394D-4C82-8F76-B10379C69EEC}|..\\LocalizacionEC.Domain\\LocalizacionEC.Domain.csproj|c:\\desarrollos cmina\\api\\apilocalizacionec\\localizacionec.domain\\entities\\facturadetalle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CFD9EE3-394D-4C82-8F76-B10379C69EEC}|..\\LocalizacionEC.Domain\\LocalizacionEC.Domain.csproj|c:\\desarrollos cmina\\api\\apilocalizacionec\\localizacionec.domain\\entities\\facturapago.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C712BA7D-1730-4EC7-B1A0-51D27CDEA87D}|..\\LocalizacionEC.Application\\LocalizacionEC.Application.csproj|c:\\desarrollos cmina\\api\\apilocalizacionec\\localizacionec.application\\localizacionec.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61410E5D-AA73-42BF-AC3F-544AAC763DE7}|LocalizacionEC.csproj|C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC\\localizacionec.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{61410E5D-AA73-42BF-AC3F-544AAC763DE7}|LocalizacionEC.csproj|solutionrelative:localizacionec.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C712BA7D-1730-4EC7-B1A0-51D27CDEA87D}|..\\LocalizacionEC.Application\\LocalizacionEC.Application.csproj|C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC.Application\\DTOs\\Establecimiento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61410E5D-AA73-42BF-AC3F-544AAC763DE7}|LocalizacionEC.csproj|C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC\\Controllers\\EmpresaController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61410E5D-AA73-42BF-AC3F-544AAC763DE7}|LocalizacionEC.csproj|solutionrelative:Controllers\\EmpresaController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C712BA7D-1730-4EC7-B1A0-51D27CDEA87D}|..\\LocalizacionEC.Application\\LocalizacionEC.Application.csproj|C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC.Application\\Interfaces\\IEstablecimientoService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C712BA7D-1730-4EC7-B1A0-51D27CDEA87D}|..\\LocalizacionEC.Application\\LocalizacionEC.Application.csproj|C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC.Application\\Services\\EstablecimientoService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61410E5D-AA73-42BF-AC3F-544AAC763DE7}|LocalizacionEC.csproj|C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC\\Controllers\\EstablecimientoController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61410E5D-AA73-42BF-AC3F-544AAC763DE7}|LocalizacionEC.csproj|solutionrelative:Controllers\\EstablecimientoController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CFD9EE3-394D-4C82-8F76-B10379C69EEC}|..\\LocalizacionEC.Domain\\LocalizacionEC.Domain.csproj|C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC.Domain\\Entities\\Establecimiento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2CFD9EE3-394D-4C82-8F76-B10379C69EEC}|..\\LocalizacionEC.Domain\\LocalizacionEC.Domain.csproj|C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC.Domain\\Entities\\Empresa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C712BA7D-1730-4EC7-B1A0-51D27CDEA87D}|..\\LocalizacionEC.Application\\LocalizacionEC.Application.csproj|C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC.Application\\Services\\EmpresaSevice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C712BA7D-1730-4EC7-B1A0-51D27CDEA87D}|..\\LocalizacionEC.Application\\LocalizacionEC.Application.csproj|C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC.Application\\Interfaces\\IEmpresaService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C712BA7D-1730-4EC7-B1A0-51D27CDEA87D}|..\\LocalizacionEC.Application\\LocalizacionEC.Application.csproj|C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC.Application\\DTOs\\CriteriosConsulta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61410E5D-AA73-42BF-AC3F-544AAC763DE7}|LocalizacionEC.csproj|C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC\\logs.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{61410E5D-AA73-42BF-AC3F-544AAC763DE7}|LocalizacionEC.csproj|solutionrelative:logs.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Establecimiento.cs",
+              "DocumentMoniker": "C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC.Domain\\Entities\\Establecimiento.cs",
+              "RelativeDocumentMoniker": "..\\LocalizacionEC.Domain\\Entities\\Establecimiento.cs",
+              "ToolTip": "C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC.Domain\\Entities\\Establecimiento.cs",
+              "RelativeToolTip": "..\\LocalizacionEC.Domain\\Entities\\Establecimiento.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABEAAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-16T15:22:39.941Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Controllers\\AuthController.cs",
+              "ViewState": "AQIAABYAAAAAAAAAAAAuwCMAAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-14T18:00:02.095Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "EmpresaController.cs",
+              "DocumentMoniker": "C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC\\Controllers\\EmpresaController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EmpresaController.cs",
+              "ToolTip": "C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC\\Controllers\\EmpresaController.cs",
+              "RelativeToolTip": "Controllers\\EmpresaController.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAABQAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-16T20:13:08.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FacturaService.cs",
+              "DocumentMoniker": "C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC.Application\\Services\\FacturaService.cs",
+              "RelativeDocumentMoniker": "..\\LocalizacionEC.Application\\Services\\FacturaService.cs",
+              "ToolTip": "C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC.Application\\Services\\FacturaService.cs",
+              "RelativeToolTip": "..\\LocalizacionEC.Application\\Services\\FacturaService.cs",
+              "ViewState": "AQIAAGgAAAAAAAAAAAAAAH4AAABdAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-07T23:00:53.207Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAAAEAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-05-08T00:23:36.61Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "EstablecimientoController.cs",
+              "DocumentMoniker": "C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC\\Controllers\\EstablecimientoController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EstablecimientoController.cs",
+              "ToolTip": "C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC\\Controllers\\EstablecimientoController.cs",
+              "RelativeToolTip": "Controllers\\EstablecimientoController.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAABcAAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-16T21:24:45.031Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FacturaControllercs.cs",
+              "DocumentMoniker": "C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC\\Controllers\\FacturaControllercs.cs",
+              "RelativeDocumentMoniker": "Controllers\\FacturaControllercs.cs",
+              "ToolTip": "C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC\\Controllers\\FacturaControllercs.cs",
+              "RelativeToolTip": "Controllers\\FacturaControllercs.cs",
+              "ViewState": "AQIAADYAAAAAAAAAAAAAAFAAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-07T23:00:16.808Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Empresa.cs",
+              "DocumentMoniker": "C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC.Application\\DTOs\\Empresa.cs",
+              "RelativeDocumentMoniker": "..\\LocalizacionEC.Application\\DTOs\\Empresa.cs",
+              "ToolTip": "C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC.Application\\DTOs\\Empresa.cs",
+              "RelativeToolTip": "..\\LocalizacionEC.Application\\DTOs\\Empresa.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABcAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-16T15:44:04.098Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Establecimiento.cs",
+              "DocumentMoniker": "C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC.Application\\DTOs\\Establecimiento.cs",
+              "RelativeDocumentMoniker": "..\\LocalizacionEC.Application\\DTOs\\Establecimiento.cs",
+              "ToolTip": "C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC.Application\\DTOs\\Establecimiento.cs",
+              "RelativeToolTip": "..\\LocalizacionEC.Application\\DTOs\\Establecimiento.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABQAAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-16T15:44:09.748Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "EstablecimientoService.cs",
+              "DocumentMoniker": "C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC.Application\\Services\\EstablecimientoService.cs",
+              "RelativeDocumentMoniker": "..\\LocalizacionEC.Application\\Services\\EstablecimientoService.cs",
+              "ToolTip": "C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC.Application\\Services\\EstablecimientoService.cs",
+              "RelativeToolTip": "..\\LocalizacionEC.Application\\Services\\EstablecimientoService.cs",
+              "ViewState": "AQIAABIAAAAAAAAAAAAAACAAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-16T17:41:50.941Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IEstablecimientoService.cs",
+              "DocumentMoniker": "C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC.Application\\Interfaces\\IEstablecimientoService.cs",
+              "RelativeDocumentMoniker": "..\\LocalizacionEC.Application\\Interfaces\\IEstablecimientoService.cs",
+              "ToolTip": "C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC.Application\\Interfaces\\IEstablecimientoService.cs",
+              "RelativeToolTip": "..\\LocalizacionEC.Application\\Interfaces\\IEstablecimientoService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-16T17:39:45.472Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC.Application\\DTOs\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "..\\LocalizacionEC.Application\\DTOs\\LoginRequest.cs",
+              "ToolTip": "C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC.Application\\DTOs\\LoginRequest.cs",
+              "RelativeToolTip": "..\\LocalizacionEC.Application\\DTOs\\LoginRequest.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-15T22:18:25.131Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LoginResponse.cs",
+              "DocumentMoniker": "C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC.Application\\DTOs\\LoginResponse.cs",
+              "RelativeDocumentMoniker": "..\\LocalizacionEC.Application\\DTOs\\LoginResponse.cs",
+              "ToolTip": "C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC.Application\\DTOs\\LoginResponse.cs",
+              "RelativeToolTip": "..\\LocalizacionEC.Application\\DTOs\\LoginResponse.cs",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAAAAwAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-15T22:11:58.833Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IFacturaService.cs",
+              "DocumentMoniker": "C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC.Application\\Interfaces\\IFacturaService.cs",
+              "RelativeDocumentMoniker": "..\\LocalizacionEC.Application\\Interfaces\\IFacturaService.cs",
+              "ToolTip": "C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC.Application\\Interfaces\\IFacturaService.cs",
+              "RelativeToolTip": "..\\LocalizacionEC.Application\\Interfaces\\IFacturaService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-07T23:00:57.718Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Empresa.cs",
+              "DocumentMoniker": "C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC.Domain\\Entities\\Empresa.cs",
+              "RelativeDocumentMoniker": "..\\LocalizacionEC.Domain\\Entities\\Empresa.cs",
+              "ToolTip": "C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC.Domain\\Entities\\Empresa.cs",
+              "RelativeToolTip": "..\\LocalizacionEC.Domain\\Entities\\Empresa.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABQAAAAuAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-16T15:29:08.873Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "EmpresaSevice.cs",
+              "DocumentMoniker": "C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC.Application\\Services\\EmpresaSevice.cs",
+              "RelativeDocumentMoniker": "..\\LocalizacionEC.Application\\Services\\EmpresaSevice.cs",
+              "ToolTip": "C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC.Application\\Services\\EmpresaSevice.cs",
+              "RelativeToolTip": "..\\LocalizacionEC.Application\\Services\\EmpresaSevice.cs",
+              "ViewState": "AQIAADMAAAAAAAAAAAAiwEEAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-16T17:38:42.672Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "IEmpresaService.cs",
+              "DocumentMoniker": "C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC.Application\\Interfaces\\IEmpresaService.cs",
+              "RelativeDocumentMoniker": "..\\LocalizacionEC.Application\\Interfaces\\IEmpresaService.cs",
+              "ToolTip": "C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC.Application\\Interfaces\\IEmpresaService.cs",
+              "RelativeToolTip": "..\\LocalizacionEC.Application\\Interfaces\\IEmpresaService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-16T17:39:27.236Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AQIAAEcAAAAAAAAAAAAlwFoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T00:38:40.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ErrorDto.cs",
+              "DocumentMoniker": "C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC.Application\\DTOs\\ErrorDto.cs",
+              "RelativeDocumentMoniker": "..\\LocalizacionEC.Application\\DTOs\\ErrorDto.cs",
+              "ToolTip": "C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC.Application\\DTOs\\ErrorDto.cs",
+              "RelativeToolTip": "..\\LocalizacionEC.Application\\DTOs\\ErrorDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-15T22:17:28.125Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Factura.cs",
+              "DocumentMoniker": "C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC.Application\\DTOs\\Factura.cs",
+              "RelativeDocumentMoniker": "..\\LocalizacionEC.Application\\DTOs\\Factura.cs",
+              "ToolTip": "C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC.Application\\DTOs\\Factura.cs",
+              "RelativeToolTip": "..\\LocalizacionEC.Application\\DTOs\\Factura.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAzAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-13T22:14:46.235Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Factura.cs",
+              "DocumentMoniker": "C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC.Domain\\Entities\\Factura.cs",
+              "RelativeDocumentMoniker": "..\\LocalizacionEC.Domain\\Entities\\Factura.cs",
+              "ToolTip": "C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC.Domain\\Entities\\Factura.cs",
+              "RelativeToolTip": "..\\LocalizacionEC.Domain\\Entities\\Factura.cs",
+              "ViewState": "AQIAAB0AAAAAAAAAAAAswDIAAAAyAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-07T23:17:31.693Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "LocalizacionECContext.cs",
+              "DocumentMoniker": "C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC.Infrastructure\\Persistence\\LocalizacionECContext.cs",
+              "RelativeDocumentMoniker": "..\\LocalizacionEC.Infrastructure\\Persistence\\LocalizacionECContext.cs",
+              "ToolTip": "C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC.Infrastructure\\Persistence\\LocalizacionECContext.cs",
+              "RelativeToolTip": "..\\LocalizacionEC.Infrastructure\\Persistence\\LocalizacionECContext.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAwwBUAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-07T23:04:14.317Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "JwtTokenService.cs",
+              "DocumentMoniker": "C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC.Infrastructure\\Auth\\JwtTokenService.cs",
+              "RelativeDocumentMoniker": "..\\LocalizacionEC.Infrastructure\\Auth\\JwtTokenService.cs",
+              "ToolTip": "C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC.Infrastructure\\Auth\\JwtTokenService.cs",
+              "RelativeToolTip": "..\\LocalizacionEC.Infrastructure\\Auth\\JwtTokenService.cs",
+              "ViewState": "AQIAAAEAAAAAAAAAAAAMwBgAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-14T17:58:58.005Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "FacturaPago.cs",
+              "DocumentMoniker": "C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC.Domain\\Entities\\FacturaPago.cs",
+              "RelativeDocumentMoniker": "..\\LocalizacionEC.Domain\\Entities\\FacturaPago.cs",
+              "ToolTip": "C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC.Domain\\Entities\\FacturaPago.cs",
+              "RelativeToolTip": "..\\LocalizacionEC.Domain\\Entities\\FacturaPago.cs",
+              "ViewState": "AQIAABEAAACAMjMzMzMewA0AAAAdAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T00:13:48.75Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "LocalizacionEC.Application.csproj",
+              "DocumentMoniker": "C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC.Application\\LocalizacionEC.Application.csproj",
+              "RelativeDocumentMoniker": "..\\LocalizacionEC.Application\\LocalizacionEC.Application.csproj",
+              "ToolTip": "C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC.Application\\LocalizacionEC.Application.csproj",
+              "RelativeToolTip": "..\\LocalizacionEC.Application\\LocalizacionEC.Application.csproj",
+              "ViewState": "AQIAAAIAAABgZmZmZiYgwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-05-07T23:05:00.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "FacturaDetalle.cs",
+              "DocumentMoniker": "C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC.Application\\DTOs\\FacturaDetalle.cs",
+              "RelativeDocumentMoniker": "..\\LocalizacionEC.Application\\DTOs\\FacturaDetalle.cs",
+              "ToolTip": "C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC.Application\\DTOs\\FacturaDetalle.cs",
+              "RelativeToolTip": "..\\LocalizacionEC.Application\\DTOs\\FacturaDetalle.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-15T22:17:27.05Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "CriteriosConsulta.cs",
+              "DocumentMoniker": "C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC.Application\\DTOs\\CriteriosConsulta.cs",
+              "RelativeDocumentMoniker": "..\\LocalizacionEC.Application\\DTOs\\CriteriosConsulta.cs",
+              "ToolTip": "C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC.Application\\DTOs\\CriteriosConsulta.cs",
+              "RelativeToolTip": "..\\LocalizacionEC.Application\\DTOs\\CriteriosConsulta.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAwwBAAAAAvAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-15T03:16:56.612Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "FacturaPago.cs",
+              "DocumentMoniker": "C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC.Application\\DTOs\\FacturaPago.cs",
+              "RelativeDocumentMoniker": "..\\LocalizacionEC.Application\\DTOs\\FacturaPago.cs",
+              "ToolTip": "C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC.Application\\DTOs\\FacturaPago.cs",
+              "RelativeToolTip": "..\\LocalizacionEC.Application\\DTOs\\FacturaPago.cs",
+              "ViewState": "AQIAAAcAAADAy8zMzEwewBMAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-08T20:30:38.05Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "logs.txt",
+              "DocumentMoniker": "C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC\\logs.txt",
+              "RelativeDocumentMoniker": "logs.txt",
+              "ToolTip": "C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC\\logs.txt",
+              "RelativeToolTip": "logs.txt",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-05-14T20:08:51.387Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IJwtTokenService.cs",
+              "DocumentMoniker": "C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC.Infrastructure\\Interfaces\\IJwtTokenService.cs",
+              "RelativeDocumentMoniker": "..\\LocalizacionEC.Infrastructure\\Interfaces\\IJwtTokenService.cs",
+              "ToolTip": "C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC.Infrastructure\\Interfaces\\IJwtTokenService.cs",
+              "RelativeToolTip": "..\\LocalizacionEC.Infrastructure\\Interfaces\\IJwtTokenService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-14T17:58:52.06Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "LocalizacionEC",
+              "DocumentMoniker": "C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC\\LocalizacionEC.csproj",
+              "RelativeDocumentMoniker": "LocalizacionEC.csproj",
+              "ToolTip": "C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC\\LocalizacionEC.csproj",
+              "RelativeToolTip": "LocalizacionEC.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-05-08T16:08:55.151Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "FacturaDetalle.cs",
+              "DocumentMoniker": "C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC.Domain\\Entities\\FacturaDetalle.cs",
+              "RelativeDocumentMoniker": "..\\LocalizacionEC.Domain\\Entities\\FacturaDetalle.cs",
+              "ToolTip": "C:\\Desarrollos cmina\\API\\APILocalizacionEC\\LocalizacionEC.Domain\\Entities\\FacturaDetalle.cs",
+              "RelativeToolTip": "..\\LocalizacionEC.Domain\\Entities\\FacturaDetalle.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAAA0AAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-07T23:57:27.642Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2562 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "Integraciones",
+    "version": "1.0"
+  },
+  "paths": {
+    "/api/Alumno/Listar": {
+      "get": {
+        "tags": [
+          "Alumno"
+        ],
+        "parameters": [
+          {
+            "name": "page",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 1
+            }
+          },
+          {
+            "name": "pageSize",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 10
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/AlumnoDtoPagedResult"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AlumnoDtoPagedResult"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AlumnoDtoPagedResult"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Alumno/ConsultId/{id}": {
+      "get": {
+        "tags": [
+          "Alumno"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/AlumnoDto"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AlumnoDto"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AlumnoDto"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Alumno/ConsultPorInstitucion/{id}": {
+      "get": {
+        "tags": [
+          "Alumno"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/AlumnoRutaSelectDto"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AlumnoRutaSelectDto"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AlumnoRutaSelectDto"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Alumno/Crear": {
+      "post": {
+        "tags": [
+          "Alumno"
+        ],
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "idAlumno": {
+                    "type": "integer",
+                    "format": "int32"
+                  },
+                  "txtIdentificacion": {
+                    "type": "string"
+                  },
+                  "txtNombre": {
+                    "type": "string"
+                  },
+                  "txtApellidos": {
+                    "type": "string"
+                  },
+                  "idInstitucion": {
+                    "type": "integer",
+                    "format": "int32"
+                  },
+                  "NombreInstitucion": {
+                    "type": "string"
+                  },
+                  "idRepresentante": {
+                    "type": "integer",
+                    "format": "int32"
+                  },
+                  "NombreRepresentante": {
+                    "type": "string"
+                  },
+                  "idCurso": {
+                    "type": "integer",
+                    "format": "int32"
+                  },
+                  "DescripcionCurso": {
+                    "type": "string"
+                  },
+                  "idParalelo": {
+                    "type": "integer",
+                    "format": "int32"
+                  },
+                  "DescripcionParalelo": {
+                    "type": "string"
+                  },
+                  "txtDireccion": {
+                    "type": "string"
+                  },
+                  "Latitud": {
+                    "type": "number",
+                    "format": "double"
+                  },
+                  "Longitud": {
+                    "type": "number",
+                    "format": "double"
+                  },
+                  "txtFoto": {
+                    "type": "string"
+                  },
+                  "txtEstado": {
+                    "type": "boolean"
+                  },
+                  "fcFechaIngreso": {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  "txtUsuarioIngreso": {
+                    "type": "string"
+                  },
+                  "fcFechaModifica": {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  "txtUsuarioModifica": {
+                    "type": "string"
+                  },
+                  "FotoArchivo": {
+                    "type": "string",
+                    "format": "binary"
+                  }
+                }
+              },
+              "encoding": {
+                "idAlumno": {
+                  "style": "form"
+                },
+                "txtIdentificacion": {
+                  "style": "form"
+                },
+                "txtNombre": {
+                  "style": "form"
+                },
+                "txtApellidos": {
+                  "style": "form"
+                },
+                "idInstitucion": {
+                  "style": "form"
+                },
+                "NombreInstitucion": {
+                  "style": "form"
+                },
+                "idRepresentante": {
+                  "style": "form"
+                },
+                "NombreRepresentante": {
+                  "style": "form"
+                },
+                "idCurso": {
+                  "style": "form"
+                },
+                "DescripcionCurso": {
+                  "style": "form"
+                },
+                "idParalelo": {
+                  "style": "form"
+                },
+                "DescripcionParalelo": {
+                  "style": "form"
+                },
+                "txtDireccion": {
+                  "style": "form"
+                },
+                "Latitud": {
+                  "style": "form"
+                },
+                "Longitud": {
+                  "style": "form"
+                },
+                "txtFoto": {
+                  "style": "form"
+                },
+                "txtEstado": {
+                  "style": "form"
+                },
+                "fcFechaIngreso": {
+                  "style": "form"
+                },
+                "txtUsuarioIngreso": {
+                  "style": "form"
+                },
+                "fcFechaModifica": {
+                  "style": "form"
+                },
+                "txtUsuarioModifica": {
+                  "style": "form"
+                },
+                "FotoArchivo": {
+                  "style": "form"
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Alumno/Actualiza/{id}": {
+      "put": {
+        "tags": [
+          "Alumno"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "idAlumno": {
+                    "type": "integer",
+                    "format": "int32"
+                  },
+                  "txtIdentificacion": {
+                    "type": "string"
+                  },
+                  "txtNombre": {
+                    "type": "string"
+                  },
+                  "txtApellidos": {
+                    "type": "string"
+                  },
+                  "idInstitucion": {
+                    "type": "integer",
+                    "format": "int32"
+                  },
+                  "NombreInstitucion": {
+                    "type": "string"
+                  },
+                  "idRepresentante": {
+                    "type": "integer",
+                    "format": "int32"
+                  },
+                  "NombreRepresentante": {
+                    "type": "string"
+                  },
+                  "idCurso": {
+                    "type": "integer",
+                    "format": "int32"
+                  },
+                  "DescripcionCurso": {
+                    "type": "string"
+                  },
+                  "idParalelo": {
+                    "type": "integer",
+                    "format": "int32"
+                  },
+                  "DescripcionParalelo": {
+                    "type": "string"
+                  },
+                  "txtDireccion": {
+                    "type": "string"
+                  },
+                  "Latitud": {
+                    "type": "number",
+                    "format": "double"
+                  },
+                  "Longitud": {
+                    "type": "number",
+                    "format": "double"
+                  },
+                  "txtFoto": {
+                    "type": "string"
+                  },
+                  "txtEstado": {
+                    "type": "boolean"
+                  },
+                  "fcFechaIngreso": {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  "txtUsuarioIngreso": {
+                    "type": "string"
+                  },
+                  "fcFechaModifica": {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  "txtUsuarioModifica": {
+                    "type": "string"
+                  },
+                  "FotoArchivo": {
+                    "type": "string",
+                    "format": "binary"
+                  }
+                }
+              },
+              "encoding": {
+                "idAlumno": {
+                  "style": "form"
+                },
+                "txtIdentificacion": {
+                  "style": "form"
+                },
+                "txtNombre": {
+                  "style": "form"
+                },
+                "txtApellidos": {
+                  "style": "form"
+                },
+                "idInstitucion": {
+                  "style": "form"
+                },
+                "NombreInstitucion": {
+                  "style": "form"
+                },
+                "idRepresentante": {
+                  "style": "form"
+                },
+                "NombreRepresentante": {
+                  "style": "form"
+                },
+                "idCurso": {
+                  "style": "form"
+                },
+                "DescripcionCurso": {
+                  "style": "form"
+                },
+                "idParalelo": {
+                  "style": "form"
+                },
+                "DescripcionParalelo": {
+                  "style": "form"
+                },
+                "txtDireccion": {
+                  "style": "form"
+                },
+                "Latitud": {
+                  "style": "form"
+                },
+                "Longitud": {
+                  "style": "form"
+                },
+                "txtFoto": {
+                  "style": "form"
+                },
+                "txtEstado": {
+                  "style": "form"
+                },
+                "fcFechaIngreso": {
+                  "style": "form"
+                },
+                "txtUsuarioIngreso": {
+                  "style": "form"
+                },
+                "fcFechaModifica": {
+                  "style": "form"
+                },
+                "txtUsuarioModifica": {
+                  "style": "form"
+                },
+                "FotoArchivo": {
+                  "style": "form"
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Alumno/Elimina/{id}": {
+      "delete": {
+        "tags": [
+          "Alumno"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Auth/login": {
+      "post": {
+        "tags": [
+          "Auth"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LoginRequestDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LoginRequestDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/LoginRequestDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          },
+          "401": {
+            "description": "Unauthorized",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProblemDetails"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Carrera": {
+      "get": {
+        "tags": [
+          "Carrera"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Carrera/Listar": {
+      "get": {
+        "tags": [
+          "Carrera"
+        ],
+        "parameters": [
+          {
+            "name": "page",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 1
+            }
+          },
+          {
+            "name": "pageSize",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 10
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Carrera/ConsultId/{id}": {
+      "get": {
+        "tags": [
+          "Carrera"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Carrera/Crear": {
+      "post": {
+        "tags": [
+          "Carrera"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CabeceraCarreraDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CabeceraCarreraDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/CabeceraCarreraDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Carrera/Actualizar/{id}": {
+      "put": {
+        "tags": [
+          "Carrera"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CabeceraCarreraDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CabeceraCarreraDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/CabeceraCarreraDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Carrera/Eliminar/{id}": {
+      "put": {
+        "tags": [
+          "Carrera"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Curso/ComboCurso": {
+      "get": {
+        "tags": [
+          "Curso"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CursoComboDto"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CursoComboDto"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CursoComboDto"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Curso/ListaCurso": {
+      "get": {
+        "tags": [
+          "Curso"
+        ],
+        "parameters": [
+          {
+            "name": "page",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 1
+            }
+          },
+          {
+            "name": "pageSize",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 10
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/CursoComboDtoPagedResult"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CursoComboDtoPagedResult"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CursoComboDtoPagedResult"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Curso/ConsultId/{id}": {
+      "get": {
+        "tags": [
+          "Curso"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/CursoComboDto"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CursoComboDto"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CursoComboDto"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Curso/CrearCurso": {
+      "post": {
+        "tags": [
+          "Curso"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CursoDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CursoDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/CursoDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Curso/Actualiza/{id}": {
+      "put": {
+        "tags": [
+          "Curso"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CursoDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CursoDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/CursoDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Curso/Elimina/{id}": {
+      "delete": {
+        "tags": [
+          "Curso"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Institucion/ComboInstitucion": {
+      "get": {
+        "tags": [
+          "Institucion"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/InstitucionComboDto"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/InstitucionComboDto"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/InstitucionComboDto"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Institucion/ListaInstitucion": {
+      "get": {
+        "tags": [
+          "Institucion"
+        ],
+        "parameters": [
+          {
+            "name": "page",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 1
+            }
+          },
+          {
+            "name": "pageSize",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 10
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/InstitucionDtoPagedResult"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/InstitucionDtoPagedResult"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/InstitucionDtoPagedResult"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Institucion/ConsultId/{id}": {
+      "get": {
+        "tags": [
+          "Institucion"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/InstitucionDto"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/InstitucionDto"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/InstitucionDto"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Institucion/Crear": {
+      "post": {
+        "tags": [
+          "Institucion"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/InstitucionDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/InstitucionDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/InstitucionDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Institucion/Actualiza/{id}": {
+      "put": {
+        "tags": [
+          "Institucion"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/InstitucionDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/InstitucionDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/InstitucionDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Institucion/Elimina/{id}": {
+      "delete": {
+        "tags": [
+          "Institucion"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Paralelo/ComboParalelo": {
+      "get": {
+        "tags": [
+          "Paralelo"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ParaleloDto"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ParaleloDto"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/ParaleloDto"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Paralelo/ListaParalelo": {
+      "get": {
+        "tags": [
+          "Paralelo"
+        ],
+        "parameters": [
+          {
+            "name": "page",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 1
+            }
+          },
+          {
+            "name": "pageSize",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 10
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ParaleloDtoPagedResult"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ParaleloDtoPagedResult"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ParaleloDtoPagedResult"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Paralelo/ConsultId/{id}": {
+      "get": {
+        "tags": [
+          "Paralelo"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ParaleloDto"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ParaleloDto"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ParaleloDto"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Paralelo/CrearParalelo": {
+      "post": {
+        "tags": [
+          "Paralelo"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ParaleloDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ParaleloDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/ParaleloDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Paralelo/Actualiza/{id}": {
+      "put": {
+        "tags": [
+          "Paralelo"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ParaleloDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ParaleloDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/ParaleloDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Paralelo/Elimina/{id}": {
+      "delete": {
+        "tags": [
+          "Paralelo"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Ruta": {
+      "get": {
+        "tags": [
+          "Ruta"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Ruta/Listar": {
+      "get": {
+        "tags": [
+          "Ruta"
+        ],
+        "parameters": [
+          {
+            "name": "page",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 1
+            }
+          },
+          {
+            "name": "pageSize",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 10
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Ruta/ConsultId/{id}": {
+      "get": {
+        "tags": [
+          "Ruta"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Ruta/Crear": {
+      "post": {
+        "tags": [
+          "Ruta"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RutaDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RutaDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/RutaDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Ruta/Actualizar/{id}": {
+      "put": {
+        "tags": [
+          "Ruta"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RutaDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RutaDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/RutaDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Ruta/Eliminar/{id}": {
+      "put": {
+        "tags": [
+          "Ruta"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Usuario/RolesUsuarios": {
+      "get": {
+        "tags": [
+          "Usuario"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/RolComboDto"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/RolComboDto"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/RolComboDto"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Usuario/ComboUsuariRoles/{rolCodigo}": {
+      "get": {
+        "tags": [
+          "Usuario"
+        ],
+        "parameters": [
+          {
+            "name": "rolCodigo",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/UsuarioComboDto"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/UsuarioComboDto"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/UsuarioComboDto"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Usuario/EstadosUsuarios": {
+      "get": {
+        "tags": [
+          "Usuario"
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/RolComboDto"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/RolComboDto"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/RolComboDto"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Usuario/ListaUsuarios": {
+      "get": {
+        "tags": [
+          "Usuario"
+        ],
+        "parameters": [
+          {
+            "name": "page",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 1
+            }
+          },
+          {
+            "name": "pageSize",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32",
+              "default": 10
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/UsuarioDtoPagedResult"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UsuarioDtoPagedResult"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UsuarioDtoPagedResult"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Usuario/ConsultId/{id}": {
+      "get": {
+        "tags": [
+          "Usuario"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/UsuarioDto"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UsuarioDto"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/UsuarioDto"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/Usuario/CrearUsuario": {
+      "post": {
+        "tags": [
+          "Usuario"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UsuarioDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UsuarioDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/UsuarioDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/Usuario/ActualizaUsuario/{id}": {
+      "put": {
+        "tags": [
+          "Usuario"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UsuarioDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/UsuarioDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/UsuarioDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "AlumnoDto": {
+        "type": "object",
+        "properties": {
+          "idAlumno": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "txtIdentificacion": {
+            "type": "string",
+            "nullable": true
+          },
+          "txtNombre": {
+            "type": "string",
+            "nullable": true
+          },
+          "txtApellidos": {
+            "type": "string",
+            "nullable": true
+          },
+          "idInstitucion": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "nombreInstitucion": {
+            "type": "string",
+            "nullable": true
+          },
+          "idRepresentante": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "nombreRepresentante": {
+            "type": "string",
+            "nullable": true
+          },
+          "idCurso": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "descripcionCurso": {
+            "type": "string",
+            "nullable": true
+          },
+          "idParalelo": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "descripcionParalelo": {
+            "type": "string",
+            "nullable": true
+          },
+          "txtDireccion": {
+            "type": "string",
+            "nullable": true
+          },
+          "latitud": {
+            "type": "number",
+            "format": "double"
+          },
+          "longitud": {
+            "type": "number",
+            "format": "double"
+          },
+          "txtFoto": {
+            "type": "string",
+            "nullable": true
+          },
+          "txtEstado": {
+            "type": "boolean"
+          },
+          "fcFechaIngreso": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "txtUsuarioIngreso": {
+            "type": "string",
+            "nullable": true
+          },
+          "fcFechaModifica": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "txtUsuarioModifica": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "AlumnoDtoPagedResult": {
+        "type": "object",
+        "properties": {
+          "page": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "pageSize": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "totalItems": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/AlumnoDto"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "AlumnoRutaSelectDto": {
+        "type": "object",
+        "properties": {
+          "idAlumno": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "nombreCompleto": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "CabeceraCarreraDto": {
+        "type": "object",
+        "properties": {
+          "idCarrera": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "idUsuarioChofer": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "nombreChofer": {
+            "type": "string",
+            "nullable": true
+          },
+          "fcFecha": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "txtHora": {
+            "type": "string",
+            "nullable": true
+          },
+          "idInstitucion": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "nombreInstitucion": {
+            "type": "string",
+            "nullable": true
+          },
+          "fcFechaIngreso": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "txtUsuarioIngreso": {
+            "type": "string",
+            "nullable": true
+          },
+          "fcFechaModifica": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "txtUsuarioModifica": {
+            "type": "string",
+            "nullable": true
+          },
+          "txtestado": {
+            "type": "boolean"
+          },
+          "detalles": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/DetalleCarreraDto"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "CursoComboDto": {
+        "type": "object",
+        "properties": {
+          "idCurso": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "txtDescripcion": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "CursoComboDtoPagedResult": {
+        "type": "object",
+        "properties": {
+          "page": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "pageSize": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "totalItems": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/CursoComboDto"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "CursoDto": {
+        "type": "object",
+        "properties": {
+          "idCurso": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "txtDescripcion": {
+            "type": "string",
+            "nullable": true
+          },
+          "fcFechaIngreso": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "txtUsuarioIngreso": {
+            "type": "string",
+            "nullable": true
+          },
+          "fcFechaModifica": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "txtUsuarioModifica": {
+            "type": "string",
+            "nullable": true
+          },
+          "txtestado": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": false
+      },
+      "DetalleCarreraDto": {
+        "type": "object",
+        "properties": {
+          "idCarreraDetalle": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "idCarrera": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "txtNombrePersona": {
+            "type": "string",
+            "nullable": true
+          },
+          "txtDestino": {
+            "type": "string",
+            "nullable": true
+          },
+          "txDescripcion": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "InstitucionComboDto": {
+        "type": "object",
+        "properties": {
+          "idInstitucion": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "txtCodigo": {
+            "type": "string",
+            "nullable": true
+          },
+          "txtNombre": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "InstitucionDto": {
+        "type": "object",
+        "properties": {
+          "idInstitucion": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "txtCodigo": {
+            "type": "string",
+            "nullable": true
+          },
+          "txtNombre": {
+            "type": "string",
+            "nullable": true
+          },
+          "txtDireccion": {
+            "type": "string",
+            "nullable": true
+          },
+          "latitud": {
+            "type": "number",
+            "format": "double"
+          },
+          "longitud": {
+            "type": "number",
+            "format": "double"
+          },
+          "fcFechaIngreso": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "txtUsuarioIngreso": {
+            "type": "string",
+            "nullable": true
+          },
+          "fcFechaModifica": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "txtUsuarioModifica": {
+            "type": "string",
+            "nullable": true
+          },
+          "txtestado": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": false
+      },
+      "InstitucionDtoPagedResult": {
+        "type": "object",
+        "properties": {
+          "page": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "pageSize": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "totalItems": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/InstitucionDto"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "LoginRequestDto": {
+        "type": "object",
+        "properties": {
+          "username": {
+            "type": "string",
+            "nullable": true
+          },
+          "password": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "ParaleloDto": {
+        "type": "object",
+        "properties": {
+          "idParalelo": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "txtDescripcion": {
+            "type": "string",
+            "nullable": true
+          },
+          "fcFechaIngreso": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "txtUsuarioIngreso": {
+            "type": "string",
+            "nullable": true
+          },
+          "fcFechaModifica": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "txtUsuarioModifica": {
+            "type": "string",
+            "nullable": true
+          },
+          "txtestado": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": false
+      },
+      "ParaleloDtoPagedResult": {
+        "type": "object",
+        "properties": {
+          "page": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "pageSize": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "totalItems": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ParaleloDto"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "ProblemDetails": {
+        "type": "object",
+        "properties": {
+          "type": {
+            "type": "string",
+            "nullable": true
+          },
+          "title": {
+            "type": "string",
+            "nullable": true
+          },
+          "status": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "detail": {
+            "type": "string",
+            "nullable": true
+          },
+          "instance": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": { }
+      },
+      "RolComboDto": {
+        "type": "object",
+        "properties": {
+          "idTipoRol": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "txtCodigo": {
+            "type": "string",
+            "nullable": true
+          },
+          "txtNombre": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "RutaDetalleDto": {
+        "type": "object",
+        "properties": {
+          "idDetalleRuta": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "idRuta": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "idAlumno": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "nombreAlumno": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "RutaDto": {
+        "type": "object",
+        "properties": {
+          "idRuta": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "txtCodigo": {
+            "type": "string",
+            "nullable": true
+          },
+          "txtDescripcion": {
+            "type": "string",
+            "nullable": true
+          },
+          "idUsuarioChofer": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "nombreChofer": {
+            "type": "string",
+            "nullable": true
+          },
+          "idInstitucion": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "nombreInstitucion": {
+            "type": "string",
+            "nullable": true
+          },
+          "fcFechaIngreso": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "txtUsuarioIngreso": {
+            "type": "string",
+            "nullable": true
+          },
+          "fcFechaModifica": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "txtUsuarioModifica": {
+            "type": "string",
+            "nullable": true
+          },
+          "txtEstado": {
+            "type": "boolean"
+          },
+          "detalles": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/RutaDetalleDto"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "UsuarioComboDto": {
+        "type": "object",
+        "properties": {
+          "idUsuario": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "txtNombres": {
+            "type": "string",
+            "nullable": true
+          },
+          "txtApellidos": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "UsuarioDto": {
+        "type": "object",
+        "properties": {
+          "idUsuario": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "txtUsuario": {
+            "type": "string",
+            "nullable": true
+          },
+          "txtClave": {
+            "type": "string",
+            "nullable": true
+          },
+          "txtidentificacion": {
+            "type": "string",
+            "nullable": true
+          },
+          "txtNombres": {
+            "type": "string",
+            "nullable": true
+          },
+          "txtApellidos": {
+            "type": "string",
+            "nullable": true
+          },
+          "idTipoRol": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "nombreRol": {
+            "type": "string",
+            "nullable": true
+          },
+          "txtDireccion": {
+            "type": "string",
+            "nullable": true
+          },
+          "txtTelefono": {
+            "type": "string",
+            "nullable": true
+          },
+          "txtEmail": {
+            "type": "string",
+            "nullable": true
+          },
+          "txtUsuarioIngreso": {
+            "type": "string",
+            "nullable": true
+          },
+          "fcFechaIngreso": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "txtUsuarioAprueba": {
+            "type": "string",
+            "nullable": true
+          },
+          "fcfechaAprobacion": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "txtUsuarioModifica": {
+            "type": "string",
+            "nullable": true
+          },
+          "fcFechaModifica": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "txtestado": {
+            "type": "string",
+            "nullable": true
+          },
+          "txtDescripcionEstado": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "UsuarioDtoPagedResult": {
+        "type": "object",
+        "properties": {
+          "page": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "pageSize": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "totalItems": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "items": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/UsuarioDto"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  }
+}

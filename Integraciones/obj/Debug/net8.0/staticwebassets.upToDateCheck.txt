@@ -1,0 +1,6 @@
+wwwroot\fotos\1.jpg
+wwwroot\fotos\2.jpg
+wwwroot\fotos\3.jpg
+wwwroot\fotos\4.jpg
+wwwroot\fotos\5.jpeg
+wwwroot\uploads\0931931521.png

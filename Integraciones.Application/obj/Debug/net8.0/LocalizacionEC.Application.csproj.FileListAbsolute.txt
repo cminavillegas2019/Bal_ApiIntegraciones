@@ -1,0 +1,17 @@
+C:\Desarrollos cmina\API\APILocalizacionEC\LocalizacionEC.Application\obj\Debug\net8.0\LocalizacionEC.Application.csproj.AssemblyReference.cache
+C:\Desarrollos cmina\API\APILocalizacionEC\LocalizacionEC.Application\obj\Debug\net8.0\LocalizacionEC.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Desarrollos cmina\API\APILocalizacionEC\LocalizacionEC.Application\obj\Debug\net8.0\LocalizacionEC.Application.AssemblyInfoInputs.cache
+C:\Desarrollos cmina\API\APILocalizacionEC\LocalizacionEC.Application\obj\Debug\net8.0\LocalizacionEC.Application.AssemblyInfo.cs
+C:\Desarrollos cmina\API\APILocalizacionEC\LocalizacionEC.Application\obj\Debug\net8.0\LocalizacionEC.Application.csproj.CoreCompileInputs.cache
+C:\Desarrollos cmina\API\APILocalizacionEC\LocalizacionEC.Application\bin\Debug\net8.0\LocalizacionEC.Application.deps.json
+C:\Desarrollos cmina\API\APILocalizacionEC\LocalizacionEC.Application\bin\Debug\net8.0\LocalizacionEC.Application.dll
+C:\Desarrollos cmina\API\APILocalizacionEC\LocalizacionEC.Application\bin\Debug\net8.0\LocalizacionEC.Application.pdb
+C:\Desarrollos cmina\API\APILocalizacionEC\LocalizacionEC.Application\bin\Debug\net8.0\LocalizacionEC.Domain.dll
+C:\Desarrollos cmina\API\APILocalizacionEC\LocalizacionEC.Application\bin\Debug\net8.0\LocalizacionEC.Domain.pdb
+C:\Desarrollos cmina\API\APILocalizacionEC\LocalizacionEC.Application\obj\Debug\net8.0\Localiza.71FDF83D.Up2Date
+C:\Desarrollos cmina\API\APILocalizacionEC\LocalizacionEC.Application\obj\Debug\net8.0\LocalizacionEC.Application.dll
+C:\Desarrollos cmina\API\APILocalizacionEC\LocalizacionEC.Application\obj\Debug\net8.0\refint\LocalizacionEC.Application.dll
+C:\Desarrollos cmina\API\APILocalizacionEC\LocalizacionEC.Application\obj\Debug\net8.0\LocalizacionEC.Application.pdb
+C:\Desarrollos cmina\API\APILocalizacionEC\LocalizacionEC.Application\obj\Debug\net8.0\ref\LocalizacionEC.Application.dll
+C:\Desarrollos cmina\API\APILocalizacionEC\LocalizacionEC.Application\bin\Debug\net8.0\LocalizacionEC.Infrastructure.dll
+C:\Desarrollos cmina\API\APILocalizacionEC\LocalizacionEC.Application\bin\Debug\net8.0\LocalizacionEC.Infrastructure.pdb

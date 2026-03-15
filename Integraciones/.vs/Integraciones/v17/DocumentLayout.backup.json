@@ -1,0 +1,1260 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{61410E5D-AA73-42BF-AC3F-544AAC763DE7}|Integraciones.csproj|c:\\desarrollos\\desarrollobal\\apiintegraciones\\integraciones\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61410E5D-AA73-42BF-AC3F-544AAC763DE7}|Integraciones.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61410E5D-AA73-42BF-AC3F-544AAC763DE7}|Integraciones.csproj|c:\\desarrollos\\desarrollobal\\apiintegraciones\\integraciones\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61410E5D-AA73-42BF-AC3F-544AAC763DE7}|Integraciones.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\dotnet\\sdk\\9.0.304\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.Sdk.ImportWorkloads.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61410E5D-AA73-42BF-AC3F-544AAC763DE7}|Integraciones.csproj|c:\\desarrollos\\desarrollobal\\apiintegraciones\\integraciones\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{61410E5D-AA73-42BF-AC3F-544AAC763DE7}|Integraciones.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C712BA7D-1730-4EC7-B1A0-51D27CDEA87D}|..\\Integraciones.Application\\Integraciones.Application.csproj|c:\\desarrollos\\desarrollobal\\apiintegraciones\\integraciones.application\\services\\usuariosevice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61410E5D-AA73-42BF-AC3F-544AAC763DE7}|Integraciones.csproj|c:\\desarrollos\\desarrollobal\\apiintegraciones\\integraciones\\controllers\\alumnocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61410E5D-AA73-42BF-AC3F-544AAC763DE7}|Integraciones.csproj|solutionrelative:controllers\\alumnocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C712BA7D-1730-4EC7-B1A0-51D27CDEA87D}|..\\Integraciones.Application\\Integraciones.Application.csproj|c:\\desarrollos\\desarrollobal\\apiintegraciones\\integraciones.application\\interfaces\\ialumnossevice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C712BA7D-1730-4EC7-B1A0-51D27CDEA87D}|..\\Integraciones.Application\\Integraciones.Application.csproj|c:\\desarrollos\\desarrollobal\\apiintegraciones\\integraciones.application\\dtos\\institucion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61410E5D-AA73-42BF-AC3F-544AAC763DE7}|Integraciones.csproj|c:\\desarrollos\\desarrollobal\\apiintegraciones\\integraciones\\controllers\\carreracontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61410E5D-AA73-42BF-AC3F-544AAC763DE7}|Integraciones.csproj|solutionrelative:controllers\\carreracontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61410E5D-AA73-42BF-AC3F-544AAC763DE7}|Integraciones.csproj|c:\\desarrollos\\desarrollobal\\apiintegraciones\\integraciones\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61410E5D-AA73-42BF-AC3F-544AAC763DE7}|Integraciones.csproj|solutionrelative:controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C712BA7D-1730-4EC7-B1A0-51D27CDEA87D}|..\\Integraciones.Application\\Integraciones.Application.csproj|c:\\desarrollos\\desarrollobal\\apiintegraciones\\integraciones.application\\services\\alumnoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C712BA7D-1730-4EC7-B1A0-51D27CDEA87D}|..\\Integraciones.Application\\Integraciones.Application.csproj|c:\\desarrollos\\desarrollobal\\apiintegraciones\\integraciones.application\\interfaces\\irutasevice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C712BA7D-1730-4EC7-B1A0-51D27CDEA87D}|..\\Integraciones.Application\\Integraciones.Application.csproj|c:\\desarrollos\\desarrollobal\\apiintegraciones\\integraciones.application\\dtos\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C712BA7D-1730-4EC7-B1A0-51D27CDEA87D}|..\\Integraciones.Application\\Integraciones.Application.csproj|c:\\desarrollos\\desarrollobal\\apiintegraciones\\integraciones.application\\services\\carrerasevice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C712BA7D-1730-4EC7-B1A0-51D27CDEA87D}|..\\Integraciones.Application\\Integraciones.Application.csproj|c:\\desarrollos\\desarrollobal\\apiintegraciones\\integraciones.application\\services\\rutasevice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C712BA7D-1730-4EC7-B1A0-51D27CDEA87D}|..\\Integraciones.Application\\Integraciones.Application.csproj|c:\\desarrollos\\desarrollobal\\apiintegraciones\\integraciones.application\\interfaces\\icarrerasevice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61410E5D-AA73-42BF-AC3F-544AAC763DE7}|Integraciones.csproj|c:\\desarrollos\\desarrollobal\\apiintegraciones\\integraciones\\controllers\\rutacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61410E5D-AA73-42BF-AC3F-544AAC763DE7}|Integraciones.csproj|solutionrelative:controllers\\rutacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C712BA7D-1730-4EC7-B1A0-51D27CDEA87D}|..\\Integraciones.Application\\Integraciones.Application.csproj|c:\\desarrollos\\desarrollobal\\apiintegraciones\\integraciones.application\\dtos\\rutadetalledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C711D9EC-13F5-4DED-8933-64565772D487}|..\\Integraciones.Domain\\Integraciones.Domain.csproj|c:\\desarrollos\\desarrollobal\\apiintegraciones\\integraciones.domain\\entities\\rutadetalle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9D3C523-36CF-4BCB-9FD4-2A0165CD0FA1}|..\\Integraciones.Infrastructure\\Integraciones.Infrastructure.csproj|c:\\desarrollos\\desarrollobal\\apiintegraciones\\integraciones.infrastructure\\persistence\\integracionescontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C711D9EC-13F5-4DED-8933-64565772D487}|..\\Integraciones.Domain\\Integraciones.Domain.csproj|c:\\desarrollos\\desarrollobal\\apiintegraciones\\integraciones.domain\\entities\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C711D9EC-13F5-4DED-8933-64565772D487}|..\\Integraciones.Domain\\Integraciones.Domain.csproj|c:\\desarrollos\\desarrollobal\\apiintegraciones\\integraciones.domain\\entities\\detallecarrera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C712BA7D-1730-4EC7-B1A0-51D27CDEA87D}|..\\Integraciones.Application\\Integraciones.Application.csproj|c:\\desarrollos\\desarrollobal\\apiintegraciones\\integraciones.application\\dtos\\rutadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C712BA7D-1730-4EC7-B1A0-51D27CDEA87D}|..\\Integraciones.Application\\Integraciones.Application.csproj|c:\\desarrollos\\desarrollobal\\apiintegraciones\\integraciones.application\\dtos\\alumnodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C711D9EC-13F5-4DED-8933-64565772D487}|..\\Integraciones.Domain\\Integraciones.Domain.csproj|c:\\desarrollos\\desarrollobal\\apiintegraciones\\integraciones.domain\\entities\\ruta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C711D9EC-13F5-4DED-8933-64565772D487}|..\\Integraciones.Domain\\Integraciones.Domain.csproj|c:\\desarrollos\\desarrollobal\\apiintegraciones\\integraciones.domain\\entities\\carrera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C712BA7D-1730-4EC7-B1A0-51D27CDEA87D}|..\\Integraciones.Application\\Integraciones.Application.csproj|c:\\desarrollos\\desarrollobal\\apiintegraciones\\integraciones.application\\dtos\\detallecarreradto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C711D9EC-13F5-4DED-8933-64565772D487}|..\\Integraciones.Domain\\Integraciones.Domain.csproj|c:\\desarrollos\\desarrollobal\\apiintegraciones\\integraciones.domain\\entities\\institucion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C712BA7D-1730-4EC7-B1A0-51D27CDEA87D}|..\\Integraciones.Application\\Integraciones.Application.csproj|c:\\desarrollos\\desarrollobal\\apiintegraciones\\integraciones.application\\services\\institucionsevice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C711D9EC-13F5-4DED-8933-64565772D487}|..\\Integraciones.Domain\\Integraciones.Domain.csproj|c:\\desarrollos\\desarrollobal\\apiintegraciones\\integraciones.domain\\entities\\alumno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61410E5D-AA73-42BF-AC3F-544AAC763DE7}|Integraciones.csproj|c:\\desarrollos\\desarrollobal\\apiintegraciones\\integraciones\\controllers\\institucioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61410E5D-AA73-42BF-AC3F-544AAC763DE7}|Integraciones.csproj|solutionrelative:controllers\\institucioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61410E5D-AA73-42BF-AC3F-544AAC763DE7}|Integraciones.csproj|c:\\desarrollos\\desarrollobal\\apiintegraciones\\integraciones\\controllers\\paralelocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61410E5D-AA73-42BF-AC3F-544AAC763DE7}|Integraciones.csproj|solutionrelative:controllers\\paralelocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61410E5D-AA73-42BF-AC3F-544AAC763DE7}|Integraciones.csproj|c:\\desarrollos\\desarrollobal\\apiintegraciones\\integraciones\\controllers\\cursocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61410E5D-AA73-42BF-AC3F-544AAC763DE7}|Integraciones.csproj|solutionrelative:controllers\\cursocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C712BA7D-1730-4EC7-B1A0-51D27CDEA87D}|..\\Integraciones.Application\\Integraciones.Application.csproj|c:\\desarrollos\\desarrollobal\\apiintegraciones\\integraciones.application\\dtos\\cabeceracarreradto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C711D9EC-13F5-4DED-8933-64565772D487}|..\\Integraciones.Domain\\Integraciones.Domain.csproj|c:\\desarrollos\\desarrollobal\\apiintegraciones\\integraciones.domain\\entities\\curso.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C711D9EC-13F5-4DED-8933-64565772D487}|..\\Integraciones.Domain\\Integraciones.Domain.csproj|c:\\desarrollos\\desarrollobal\\apiintegraciones\\integraciones.domain\\entities\\paralelo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C712BA7D-1730-4EC7-B1A0-51D27CDEA87D}|..\\Integraciones.Application\\Integraciones.Application.csproj|c:\\desarrollos\\desarrollobal\\apiintegraciones\\integraciones.application\\services\\paralelosevice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C712BA7D-1730-4EC7-B1A0-51D27CDEA87D}|..\\Integraciones.Application\\Integraciones.Application.csproj|c:\\desarrollos\\desarrollobal\\apiintegraciones\\integraciones.application\\dtos\\paralelodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C712BA7D-1730-4EC7-B1A0-51D27CDEA87D}|..\\Integraciones.Application\\Integraciones.Application.csproj|c:\\desarrollos\\desarrollobal\\apiintegraciones\\integraciones.application\\interfaces\\iparaleloservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C712BA7D-1730-4EC7-B1A0-51D27CDEA87D}|..\\Integraciones.Application\\Integraciones.Application.csproj|c:\\desarrollos\\desarrollobal\\apiintegraciones\\integraciones.application\\services\\cursosevice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C712BA7D-1730-4EC7-B1A0-51D27CDEA87D}|..\\Integraciones.Application\\Integraciones.Application.csproj|c:\\desarrollos\\desarrollobal\\apiintegraciones\\integraciones.application\\interfaces\\icursosevice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C712BA7D-1730-4EC7-B1A0-51D27CDEA87D}|..\\Integraciones.Application\\Integraciones.Application.csproj|c:\\desarrollos\\desarrollobal\\apiintegraciones\\integraciones.application\\dtos\\cursodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C711D9EC-13F5-4DED-8933-64565772D487}|..\\Integraciones.Domain\\Integraciones.Domain.csproj|c:\\desarrollos\\desarrollobal\\apiintegraciones\\integraciones.domain\\entities\\tiporol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C712BA7D-1730-4EC7-B1A0-51D27CDEA87D}|..\\Integraciones.Application\\Integraciones.Application.csproj|c:\\desarrollos\\desarrollobal\\apiintegraciones\\integraciones.application\\interfaces\\iinstitucionsevice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Desarrollos\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Application\\Interfaces\\IAseguradoraSevice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C711D9EC-13F5-4DED-8933-64565772D487}|..\\Integraciones.Domain\\Integraciones.Domain.csproj|c:\\desarrollos\\desarrollobal\\apiintegraciones\\integraciones.domain\\entities\\estadosusuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C712BA7D-1730-4EC7-B1A0-51D27CDEA87D}|..\\Integraciones.Application\\Integraciones.Application.csproj|c:\\desarrollos\\desarrollobal\\apiintegraciones\\integraciones.application\\dtos\\loginresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Desarrollos cmina\\Integraciones\\ApiIntegraciones\\Integraciones.Application\\Services\\IdentificacionSevice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61410E5D-AA73-42BF-AC3F-544AAC763DE7}|Integraciones.csproj|c:\\desarrollos\\desarrollobal\\apiintegraciones\\integraciones\\integraciones.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{61410E5D-AA73-42BF-AC3F-544AAC763DE7}|Integraciones.csproj|solutionrelative:integraciones.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Desarrollos cmina\\API\\ApiIntegraciones\\Integraciones.Application\\DTOs\\LoginResponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Desarrollos cmina\\API\\ApiIntegraciones\\Integraciones.Application\\DTOs\\LoginRequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Desarrollos cmina\\API\\ApiIntegraciones\\Integraciones.Application\\Services\\IdentificacionSevice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Desarrollos cmina\\API\\ApiIntegraciones\\Integraciones.Infrastructure\\Persistence\\IntegracionesContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Desarrollos cmina\\API\\ApiIntegraciones\\Integraciones.Domain\\Entities\\Identificacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Desarrollos cmina\\API\\ApiIntegraciones\\Integraciones.Application\\DTOs\\Identificacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Desarrollos cmina\\API\\ApiIntegraciones\\Integraciones.Application\\DTOs\\CriteriosConsulta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Desarrollos cmina\\API\\ApiIntegraciones\\Integraciones.Application\\Interfaces\\IIdentificacionService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Desarrollos cmina\\Integraciones\\ApiIntegraciones\\Integraciones.Domain\\Entities\\Identificacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Desarrollos cmina\\Integraciones\\ApiIntegraciones\\Integraciones.Application\\Interfaces\\IIdentificacionService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Desarrollos cmina\\Integraciones\\ApiIntegraciones\\Integraciones.Infrastructure\\Persistence\\IntegracionesContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Desarrollos cmina\\Integraciones\\ApiIntegraciones\\Integraciones.Application\\DTOs\\Identificacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Desarrollos cmina\\Integraciones\\ApiIntegraciones\\Integraciones.Application\\DTOs\\ErrorDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Desarrollos cmina\\Integraciones\\ApiIntegraciones\\Integraciones.Application\\DTOs\\LoginResponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Desarrollos cmina\\Integraciones\\ApiIntegraciones\\Integraciones.Infrastructure\\Auth\\JwtTokenService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Desarrollos cmina\\Integraciones\\ApiIntegraciones\\Integraciones.Application\\DTOs\\LoginRequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Desarrollos cmina\\Integraciones\\ApiIntegraciones\\Integraciones.Application\\Integraciones.Application.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Desarrollos\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Application\\DTOs\\PagedResult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Desarrollos\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Infrastructure\\Persistence\\IntegracionesContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Desarrollos\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Application\\Interfaces\\IProductoService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Desarrollos\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Application\\DTOs\\Producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Desarrollos\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Application\\DTOs\\Aseguradora.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Desarrollos\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Application\\Services\\AseguradoraSevice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Desarrollos\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Domain\\Entities\\Producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Desarrollos\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Domain\\Entities\\Ramo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Desarrollos\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Domain\\Entities\\Aseguradora.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Desarrollos\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Application\\Services\\IdentificacionSevice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Desarrollos\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Application\\Interfaces\\IIdentificacionService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Desarrollos\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Application\\DTOs\\Identificacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Desarrollos\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Domain\\Entities\\Identificacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Desarrollos\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Application\\DTOs\\LoginRequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Desarrollos\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Application\\DTOs\\LoginResponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Desarrollos\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Infrastructure\\Auth\\JwtTokenService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 336,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AlumnoController.cs",
+              "DocumentMoniker": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones\\Controllers\\AlumnoController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AlumnoController.cs",
+              "ToolTip": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones\\Controllers\\AlumnoController.cs",
+              "RelativeToolTip": "Controllers\\AlumnoController.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T13:43:54.344Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAIwBsAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T19:12:06.231Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ICarreraSevice.cs",
+              "DocumentMoniker": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Application\\Interfaces\\ICarreraSevice.cs",
+              "RelativeDocumentMoniker": "..\\Integraciones.Application\\Interfaces\\ICarreraSevice.cs",
+              "ToolTip": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Application\\Interfaces\\ICarreraSevice.cs",
+              "RelativeToolTip": "..\\Integraciones.Application\\Interfaces\\ICarreraSevice.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T03:53:23.261Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "RutaDetalleDto.cs",
+              "DocumentMoniker": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Application\\DTOs\\RutaDetalleDto.cs",
+              "RelativeDocumentMoniker": "..\\Integraciones.Application\\DTOs\\RutaDetalleDto.cs",
+              "ToolTip": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Application\\DTOs\\RutaDetalleDto.cs",
+              "RelativeToolTip": "..\\Integraciones.Application\\DTOs\\RutaDetalleDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T01:13:03.254Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "DetalleCarrera.cs",
+              "DocumentMoniker": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Domain\\Entities\\DetalleCarrera.cs",
+              "RelativeDocumentMoniker": "..\\Integraciones.Domain\\Entities\\DetalleCarrera.cs",
+              "ToolTip": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Domain\\Entities\\DetalleCarrera.cs",
+              "RelativeToolTip": "..\\Integraciones.Domain\\Entities\\DetalleCarrera.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAiwBwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-22T23:42:34.293Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IRutaSevice.cs",
+              "DocumentMoniker": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Application\\Interfaces\\IRutaSevice.cs",
+              "RelativeDocumentMoniker": "..\\Integraciones.Application\\Interfaces\\IRutaSevice.cs",
+              "ToolTip": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Application\\Interfaces\\IRutaSevice.cs",
+              "RelativeToolTip": "..\\Integraciones.Application\\Interfaces\\IRutaSevice.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T21:14:29.351Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-23T02:51:15.371Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAABEAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T02:22:50.001Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Microsoft.NET.Sdk.ImportWorkloads.targets",
+              "DocumentMoniker": "C:\\Program Files\\dotnet\\sdk\\9.0.304\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.Sdk.ImportWorkloads.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Program Files\\dotnet\\sdk\\9.0.304\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.Sdk.ImportWorkloads.targets",
+              "ToolTip": "C:\\Program Files\\dotnet\\sdk\\9.0.304\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.Sdk.ImportWorkloads.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\Program Files\\dotnet\\sdk\\9.0.304\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.Sdk.ImportWorkloads.targets",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2026-03-11T05:34:45.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UsuarioSevice.cs",
+              "DocumentMoniker": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Application\\Services\\UsuarioSevice.cs",
+              "RelativeDocumentMoniker": "..\\Integraciones.Application\\Services\\UsuarioSevice.cs",
+              "ToolTip": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Application\\Services\\UsuarioSevice.cs",
+              "RelativeToolTip": "..\\Integraciones.Application\\Services\\UsuarioSevice.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAAACgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T04:41:55.261Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CarreraSevice.cs",
+              "DocumentMoniker": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Application\\Services\\CarreraSevice.cs",
+              "RelativeDocumentMoniker": "..\\Integraciones.Application\\Services\\CarreraSevice.cs",
+              "ToolTip": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Application\\Services\\CarreraSevice.cs",
+              "RelativeToolTip": "..\\Integraciones.Application\\Services\\CarreraSevice.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAiwCcAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T03:49:07.028Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UsuarioController.cs",
+              "DocumentMoniker": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones\\Controllers\\UsuarioController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UsuarioController.cs",
+              "ToolTip": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones\\Controllers\\UsuarioController.cs",
+              "RelativeToolTip": "Controllers\\UsuarioController.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAAADkAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T04:40:27.62Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Application\\DTOs\\Usuario.cs",
+              "RelativeDocumentMoniker": "..\\Integraciones.Application\\DTOs\\Usuario.cs",
+              "ToolTip": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Application\\DTOs\\Usuario.cs",
+              "RelativeToolTip": "..\\Integraciones.Application\\DTOs\\Usuario.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAiwDAAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T04:36:20.158Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Institucion.cs",
+              "DocumentMoniker": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Application\\DTOs\\Institucion.cs",
+              "RelativeDocumentMoniker": "..\\Integraciones.Application\\DTOs\\Institucion.cs",
+              "ToolTip": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Application\\DTOs\\Institucion.cs",
+              "RelativeToolTip": "..\\Integraciones.Application\\DTOs\\Institucion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T08:18:51.023Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IAlumnosSevice.cs",
+              "DocumentMoniker": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Application\\Interfaces\\IAlumnosSevice.cs",
+              "RelativeDocumentMoniker": "..\\Integraciones.Application\\Interfaces\\IAlumnosSevice.cs",
+              "ToolTip": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Application\\Interfaces\\IAlumnosSevice.cs",
+              "RelativeToolTip": "..\\Integraciones.Application\\Interfaces\\IAlumnosSevice.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T13:44:45.901Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AlumnoService.cs",
+              "DocumentMoniker": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Application\\Services\\AlumnoService.cs",
+              "RelativeDocumentMoniker": "..\\Integraciones.Application\\Services\\AlumnoService.cs",
+              "ToolTip": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Application\\Services\\AlumnoService.cs",
+              "RelativeToolTip": "..\\Integraciones.Application\\Services\\AlumnoService.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAAHsAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T06:46:06.39Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CarreraController.cs",
+              "DocumentMoniker": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones\\Controllers\\CarreraController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CarreraController.cs",
+              "ToolTip": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones\\Controllers\\CarreraController.cs",
+              "RelativeToolTip": "Controllers\\CarreraController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAB4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T06:57:58.428Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Domain\\Entities\\Usuario.cs",
+              "RelativeDocumentMoniker": "..\\Integraciones.Domain\\Entities\\Usuario.cs",
+              "ToolTip": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Domain\\Entities\\Usuario.cs",
+              "RelativeToolTip": "..\\Integraciones.Domain\\Entities\\Usuario.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAAC4AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T04:30:25.596Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IntegracionesContext.cs",
+              "DocumentMoniker": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Infrastructure\\Persistence\\IntegracionesContext.cs",
+              "RelativeDocumentMoniker": "..\\Integraciones.Infrastructure\\Persistence\\IntegracionesContext.cs",
+              "ToolTip": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Infrastructure\\Persistence\\IntegracionesContext.cs",
+              "RelativeToolTip": "..\\Integraciones.Infrastructure\\Persistence\\IntegracionesContext.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAAAHkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T04:45:28.721Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "RutaController.cs",
+              "DocumentMoniker": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones\\Controllers\\RutaController.cs",
+              "RelativeDocumentMoniker": "Controllers\\RutaController.cs",
+              "ToolTip": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones\\Controllers\\RutaController.cs",
+              "RelativeToolTip": "Controllers\\RutaController.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAAADEAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T11:46:11.065Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "RutaSevice.cs",
+              "DocumentMoniker": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Application\\Services\\RutaSevice.cs",
+              "RelativeDocumentMoniker": "..\\Integraciones.Application\\Services\\RutaSevice.cs",
+              "ToolTip": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Application\\Services\\RutaSevice.cs",
+              "RelativeToolTip": "..\\Integraciones.Application\\Services\\RutaSevice.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAAAHoAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T21:20:35.978Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "RutaDetalle.cs",
+              "DocumentMoniker": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Domain\\Entities\\RutaDetalle.cs",
+              "RelativeDocumentMoniker": "..\\Integraciones.Domain\\Entities\\RutaDetalle.cs",
+              "ToolTip": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Domain\\Entities\\RutaDetalle.cs",
+              "RelativeToolTip": "..\\Integraciones.Domain\\Entities\\RutaDetalle.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAiwBcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T08:31:07.519Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AlumnoDto.cs",
+              "DocumentMoniker": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Application\\DTOs\\AlumnoDto.cs",
+              "RelativeDocumentMoniker": "..\\Integraciones.Application\\DTOs\\AlumnoDto.cs",
+              "ToolTip": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Application\\DTOs\\AlumnoDto.cs",
+              "RelativeToolTip": "..\\Integraciones.Application\\DTOs\\AlumnoDto.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAADQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T03:42:42.373Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "RutaDto.cs",
+              "DocumentMoniker": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Application\\DTOs\\RutaDto.cs",
+              "RelativeDocumentMoniker": "..\\Integraciones.Application\\DTOs\\RutaDto.cs",
+              "ToolTip": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Application\\DTOs\\RutaDto.cs",
+              "RelativeToolTip": "..\\Integraciones.Application\\DTOs\\RutaDto.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAiwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T21:15:09.469Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Institucion.cs",
+              "DocumentMoniker": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Domain\\Entities\\Institucion.cs",
+              "RelativeDocumentMoniker": "..\\Integraciones.Domain\\Entities\\Institucion.cs",
+              "ToolTip": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Domain\\Entities\\Institucion.cs",
+              "RelativeToolTip": "..\\Integraciones.Domain\\Entities\\Institucion.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAiwCIAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T08:11:04.479Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Carrera.cs",
+              "DocumentMoniker": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Domain\\Entities\\Carrera.cs",
+              "RelativeDocumentMoniker": "..\\Integraciones.Domain\\Entities\\Carrera.cs",
+              "ToolTip": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Domain\\Entities\\Carrera.cs",
+              "RelativeToolTip": "..\\Integraciones.Domain\\Entities\\Carrera.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAiwBAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-22T23:35:38.777Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Ruta.cs",
+              "DocumentMoniker": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Domain\\Entities\\Ruta.cs",
+              "RelativeDocumentMoniker": "..\\Integraciones.Domain\\Entities\\Ruta.cs",
+              "ToolTip": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Domain\\Entities\\Ruta.cs",
+              "RelativeToolTip": "..\\Integraciones.Domain\\Entities\\Ruta.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T08:29:08.395Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "DetalleCarreraDto.cs",
+              "DocumentMoniker": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Application\\DTOs\\DetalleCarreraDto.cs",
+              "RelativeDocumentMoniker": "..\\Integraciones.Application\\DTOs\\DetalleCarreraDto.cs",
+              "ToolTip": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Application\\DTOs\\DetalleCarreraDto.cs",
+              "RelativeToolTip": "..\\Integraciones.Application\\DTOs\\DetalleCarreraDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T21:18:40.849Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "CursoController.cs",
+              "DocumentMoniker": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones\\Controllers\\CursoController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CursoController.cs",
+              "ToolTip": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones\\Controllers\\CursoController.cs",
+              "RelativeToolTip": "Controllers\\CursoController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACMAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T15:30:54.179Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "InstitucionSevice.cs",
+              "DocumentMoniker": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Application\\Services\\InstitucionSevice.cs",
+              "RelativeDocumentMoniker": "..\\Integraciones.Application\\Services\\InstitucionSevice.cs",
+              "ToolTip": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Application\\Services\\InstitucionSevice.cs",
+              "RelativeToolTip": "..\\Integraciones.Application\\Services\\InstitucionSevice.cs",
+              "ViewState": "AgIAAJMAAAAAAAAAAAAAAKkAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T03:38:05.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Alumno.cs",
+              "DocumentMoniker": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Domain\\Entities\\Alumno.cs",
+              "RelativeDocumentMoniker": "..\\Integraciones.Domain\\Entities\\Alumno.cs",
+              "ToolTip": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Domain\\Entities\\Alumno.cs",
+              "RelativeToolTip": "..\\Integraciones.Domain\\Entities\\Alumno.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAABoAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T02:51:54.797Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "InstitucionController.cs",
+              "DocumentMoniker": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones\\Controllers\\InstitucionController.cs",
+              "RelativeDocumentMoniker": "Controllers\\InstitucionController.cs",
+              "ToolTip": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones\\Controllers\\InstitucionController.cs",
+              "RelativeToolTip": "Controllers\\InstitucionController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T22:23:08.041Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ParaleloController.cs",
+              "DocumentMoniker": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones\\Controllers\\ParaleloController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ParaleloController.cs",
+              "ToolTip": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones\\Controllers\\ParaleloController.cs",
+              "RelativeToolTip": "Controllers\\ParaleloController.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAAB8AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T16:57:00.724Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "CabeceraCarreraDto.cs",
+              "DocumentMoniker": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Application\\DTOs\\CabeceraCarreraDto.cs",
+              "RelativeDocumentMoniker": "..\\Integraciones.Application\\DTOs\\CabeceraCarreraDto.cs",
+              "ToolTip": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Application\\DTOs\\CabeceraCarreraDto.cs",
+              "RelativeToolTip": "..\\Integraciones.Application\\DTOs\\CabeceraCarreraDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T06:55:31.829Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Paralelo.cs",
+              "DocumentMoniker": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Domain\\Entities\\Paralelo.cs",
+              "RelativeDocumentMoniker": "..\\Integraciones.Domain\\Entities\\Paralelo.cs",
+              "ToolTip": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Domain\\Entities\\Paralelo.cs",
+              "RelativeToolTip": "..\\Integraciones.Domain\\Entities\\Paralelo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T16:46:12.129Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Curso.cs",
+              "DocumentMoniker": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Domain\\Entities\\Curso.cs",
+              "RelativeDocumentMoniker": "..\\Integraciones.Domain\\Entities\\Curso.cs",
+              "ToolTip": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Domain\\Entities\\Curso.cs",
+              "RelativeToolTip": "..\\Integraciones.Domain\\Entities\\Curso.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T15:08:32.287Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "ParaleloSevice.cs",
+              "DocumentMoniker": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Application\\Services\\ParaleloSevice.cs",
+              "RelativeDocumentMoniker": "..\\Integraciones.Application\\Services\\ParaleloSevice.cs",
+              "ToolTip": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Application\\Services\\ParaleloSevice.cs",
+              "RelativeToolTip": "..\\Integraciones.Application\\Services\\ParaleloSevice.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAcwHIAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T16:47:02.564Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "ParaleloDto.cs",
+              "DocumentMoniker": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Application\\DTOs\\ParaleloDto.cs",
+              "RelativeDocumentMoniker": "..\\Integraciones.Application\\DTOs\\ParaleloDto.cs",
+              "ToolTip": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Application\\DTOs\\ParaleloDto.cs",
+              "RelativeToolTip": "..\\Integraciones.Application\\DTOs\\ParaleloDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T16:50:01.445Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "ICursoSevice.cs",
+              "DocumentMoniker": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Application\\Interfaces\\ICursoSevice.cs",
+              "RelativeDocumentMoniker": "..\\Integraciones.Application\\Interfaces\\ICursoSevice.cs",
+              "ToolTip": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Application\\Interfaces\\ICursoSevice.cs",
+              "RelativeToolTip": "..\\Integraciones.Application\\Interfaces\\ICursoSevice.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T15:13:52.778Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "IParaleloService.cs",
+              "DocumentMoniker": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Application\\Interfaces\\IParaleloService.cs",
+              "RelativeDocumentMoniker": "..\\Integraciones.Application\\Interfaces\\IParaleloService.cs",
+              "ToolTip": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Application\\Interfaces\\IParaleloService.cs",
+              "RelativeToolTip": "..\\Integraciones.Application\\Interfaces\\IParaleloService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T16:49:33.676Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "CursoSevice.cs",
+              "DocumentMoniker": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Application\\Services\\CursoSevice.cs",
+              "RelativeDocumentMoniker": "..\\Integraciones.Application\\Services\\CursoSevice.cs",
+              "ToolTip": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Application\\Services\\CursoSevice.cs",
+              "RelativeToolTip": "..\\Integraciones.Application\\Services\\CursoSevice.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAvwFcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T15:15:05.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "CursoDto.cs",
+              "DocumentMoniker": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Application\\DTOs\\CursoDto.cs",
+              "RelativeDocumentMoniker": "..\\Integraciones.Application\\DTOs\\CursoDto.cs",
+              "ToolTip": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Application\\DTOs\\CursoDto.cs",
+              "RelativeToolTip": "..\\Integraciones.Application\\DTOs\\CursoDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-24T15:11:52.396Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "IInstitucionSevice.cs",
+              "DocumentMoniker": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Application\\Interfaces\\IInstitucionSevice.cs",
+              "RelativeDocumentMoniker": "..\\Integraciones.Application\\Interfaces\\IInstitucionSevice.cs",
+              "ToolTip": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Application\\Interfaces\\IInstitucionSevice.cs",
+              "RelativeToolTip": "..\\Integraciones.Application\\Interfaces\\IInstitucionSevice.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-18T08:15:09.227Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "TipoRol.cs",
+              "DocumentMoniker": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Domain\\Entities\\TipoRol.cs",
+              "RelativeDocumentMoniker": "..\\Integraciones.Domain\\Entities\\TipoRol.cs",
+              "ToolTip": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Domain\\Entities\\TipoRol.cs",
+              "RelativeToolTip": "..\\Integraciones.Domain\\Entities\\TipoRol.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T17:33:46.136Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "IAseguradoraSevice.cs",
+              "DocumentMoniker": "C:\\Desarrollos\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Application\\Interfaces\\IAseguradoraSevice.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Application\\Interfaces\\IAseguradoraSevice.cs",
+              "ToolTip": "C:\\Desarrollos\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Application\\Interfaces\\IAseguradoraSevice.cs",
+              "RelativeToolTip": "..\\..\\..\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Application\\Interfaces\\IAseguradoraSevice.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABMAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T20:36:43.282Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "EstadosUsuarios.cs",
+              "DocumentMoniker": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Domain\\Entities\\EstadosUsuarios.cs",
+              "RelativeDocumentMoniker": "..\\Integraciones.Domain\\Entities\\EstadosUsuarios.cs",
+              "ToolTip": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Domain\\Entities\\EstadosUsuarios.cs",
+              "RelativeToolTip": "..\\Integraciones.Domain\\Entities\\EstadosUsuarios.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T19:29:03.482Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "IntegracionesContext.cs",
+              "DocumentMoniker": "C:\\Desarrollos\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Infrastructure\\Persistence\\IntegracionesContext.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Infrastructure\\Persistence\\IntegracionesContext.cs",
+              "ToolTip": "C:\\Desarrollos\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Infrastructure\\Persistence\\IntegracionesContext.cs",
+              "RelativeToolTip": "..\\..\\..\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Infrastructure\\Persistence\\IntegracionesContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T03:43:02.338Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "LoginResponse.cs",
+              "DocumentMoniker": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Application\\DTOs\\LoginResponse.cs",
+              "RelativeDocumentMoniker": "..\\Integraciones.Application\\DTOs\\LoginResponse.cs",
+              "ToolTip": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones.Application\\DTOs\\LoginResponse.cs",
+              "RelativeToolTip": "..\\Integraciones.Application\\DTOs\\LoginResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T15:00:28.042Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "PagedResult.cs",
+              "DocumentMoniker": "C:\\Desarrollos\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Application\\DTOs\\PagedResult.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Application\\DTOs\\PagedResult.cs",
+              "ToolTip": "C:\\Desarrollos\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Application\\DTOs\\PagedResult.cs",
+              "RelativeToolTip": "..\\..\\..\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Application\\DTOs\\PagedResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T04:21:18.956Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "IProductoService.cs",
+              "DocumentMoniker": "C:\\Desarrollos\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Application\\Interfaces\\IProductoService.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Application\\Interfaces\\IProductoService.cs",
+              "ToolTip": "C:\\Desarrollos\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Application\\Interfaces\\IProductoService.cs",
+              "RelativeToolTip": "..\\..\\..\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Application\\Interfaces\\IProductoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T05:27:20.835Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "Producto.cs",
+              "DocumentMoniker": "C:\\Desarrollos\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Application\\DTOs\\Producto.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Application\\DTOs\\Producto.cs",
+              "ToolTip": "C:\\Desarrollos\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Application\\DTOs\\Producto.cs",
+              "RelativeToolTip": "..\\..\\..\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Application\\DTOs\\Producto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T05:26:02.937Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "Aseguradora.cs",
+              "DocumentMoniker": "C:\\Desarrollos\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Application\\DTOs\\Aseguradora.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Application\\DTOs\\Aseguradora.cs",
+              "ToolTip": "C:\\Desarrollos\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Application\\DTOs\\Aseguradora.cs",
+              "RelativeToolTip": "..\\..\\..\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Application\\DTOs\\Aseguradora.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAgwCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T03:40:15.145Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "AseguradoraSevice.cs",
+              "DocumentMoniker": "C:\\Desarrollos\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Application\\Services\\AseguradoraSevice.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Application\\Services\\AseguradoraSevice.cs",
+              "ToolTip": "C:\\Desarrollos\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Application\\Services\\AseguradoraSevice.cs",
+              "RelativeToolTip": "..\\..\\..\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Application\\Services\\AseguradoraSevice.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACoAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T06:57:43.85Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "Producto.cs",
+              "DocumentMoniker": "C:\\Desarrollos\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Domain\\Entities\\Producto.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Domain\\Entities\\Producto.cs",
+              "ToolTip": "C:\\Desarrollos\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Domain\\Entities\\Producto.cs",
+              "RelativeToolTip": "..\\..\\..\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Domain\\Entities\\Producto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T05:23:01.814Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "Ramo.cs",
+              "DocumentMoniker": "C:\\Desarrollos\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Domain\\Entities\\Ramo.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Domain\\Entities\\Ramo.cs",
+              "ToolTip": "C:\\Desarrollos\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Domain\\Entities\\Ramo.cs",
+              "RelativeToolTip": "..\\..\\..\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Domain\\Entities\\Ramo.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T02:18:37.534Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "Aseguradora.cs",
+              "DocumentMoniker": "C:\\Desarrollos\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Domain\\Entities\\Aseguradora.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Domain\\Entities\\Aseguradora.cs",
+              "ToolTip": "C:\\Desarrollos\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Domain\\Entities\\Aseguradora.cs",
+              "RelativeToolTip": "..\\..\\..\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Domain\\Entities\\Aseguradora.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T03:43:37.22Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "IdentificacionSevice.cs",
+              "DocumentMoniker": "C:\\Desarrollos\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Application\\Services\\IdentificacionSevice.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Application\\Services\\IdentificacionSevice.cs",
+              "ToolTip": "C:\\Desarrollos\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Application\\Services\\IdentificacionSevice.cs",
+              "RelativeToolTip": "..\\..\\..\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Application\\Services\\IdentificacionSevice.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAtwCIAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-26T02:54:38.922Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "IIdentificacionService.cs",
+              "DocumentMoniker": "C:\\Desarrollos\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Application\\Interfaces\\IIdentificacionService.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Application\\Interfaces\\IIdentificacionService.cs",
+              "ToolTip": "C:\\Desarrollos\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Application\\Interfaces\\IIdentificacionService.cs",
+              "RelativeToolTip": "..\\..\\..\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Application\\Interfaces\\IIdentificacionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T02:23:08.11Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "Identificacion.cs",
+              "DocumentMoniker": "C:\\Desarrollos\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Application\\DTOs\\Identificacion.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Application\\DTOs\\Identificacion.cs",
+              "ToolTip": "C:\\Desarrollos\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Application\\DTOs\\Identificacion.cs",
+              "RelativeToolTip": "..\\..\\..\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Application\\DTOs\\Identificacion.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAACEAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T02:17:40.612Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "Identificacion.cs",
+              "DocumentMoniker": "C:\\Desarrollos\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Domain\\Entities\\Identificacion.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Domain\\Entities\\Identificacion.cs",
+              "ToolTip": "C:\\Desarrollos\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Domain\\Entities\\Identificacion.cs",
+              "RelativeToolTip": "..\\..\\..\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Domain\\Entities\\Identificacion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T02:17:21.313Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Integraciones",
+              "DocumentMoniker": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones\\Integraciones.csproj",
+              "RelativeDocumentMoniker": "Integraciones.csproj",
+              "ToolTip": "C:\\Desarrollos\\DesarrolloBAL\\ApiIntegraciones\\Integraciones\\Integraciones.csproj",
+              "RelativeToolTip": "Integraciones.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-01T21:14:31.185Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "IntegracionesContext.cs",
+              "DocumentMoniker": "C:\\Desarrollos cmina\\Integraciones\\ApiIntegraciones\\Integraciones.Infrastructure\\Persistence\\IntegracionesContext.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Desarrollos cmina\\Integraciones\\ApiIntegraciones\\Integraciones.Infrastructure\\Persistence\\IntegracionesContext.cs",
+              "ToolTip": "C:\\Desarrollos cmina\\Integraciones\\ApiIntegraciones\\Integraciones.Infrastructure\\Persistence\\IntegracionesContext.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\Desarrollos cmina\\Integraciones\\ApiIntegraciones\\Integraciones.Infrastructure\\Persistence\\IntegracionesContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T04:28:38.46Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "C:\\Desarrollos\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Application\\DTOs\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Application\\DTOs\\LoginRequest.cs",
+              "ToolTip": "C:\\Desarrollos\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Application\\DTOs\\LoginRequest.cs",
+              "RelativeToolTip": "..\\..\\..\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Application\\DTOs\\LoginRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T02:17:27.18Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "IIdentificacionService.cs",
+              "DocumentMoniker": "C:\\Desarrollos cmina\\Integraciones\\ApiIntegraciones\\Integraciones.Application\\Interfaces\\IIdentificacionService.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Desarrollos cmina\\Integraciones\\ApiIntegraciones\\Integraciones.Application\\Interfaces\\IIdentificacionService.cs",
+              "ToolTip": "C:\\Desarrollos cmina\\Integraciones\\ApiIntegraciones\\Integraciones.Application\\Interfaces\\IIdentificacionService.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\Desarrollos cmina\\Integraciones\\ApiIntegraciones\\Integraciones.Application\\Interfaces\\IIdentificacionService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAAA9AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T02:02:21.511Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "LoginResponse.cs",
+              "DocumentMoniker": "C:\\Desarrollos\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Application\\DTOs\\LoginResponse.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Application\\DTOs\\LoginResponse.cs",
+              "ToolTip": "C:\\Desarrollos\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Application\\DTOs\\LoginResponse.cs",
+              "RelativeToolTip": "..\\..\\..\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Application\\DTOs\\LoginResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T02:17:30.431Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "JwtTokenService.cs",
+              "DocumentMoniker": "C:\\Desarrollos\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Infrastructure\\Auth\\JwtTokenService.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Infrastructure\\Auth\\JwtTokenService.cs",
+              "ToolTip": "C:\\Desarrollos\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Infrastructure\\Auth\\JwtTokenService.cs",
+              "RelativeToolTip": "..\\..\\..\\Desarrollo allbroker\\ApiIntegraciones\\Integraciones.Infrastructure\\Auth\\JwtTokenService.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAAABoAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T02:22:04.098Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "Identificacion.cs",
+              "DocumentMoniker": "C:\\Desarrollos cmina\\Integraciones\\ApiIntegraciones\\Integraciones.Domain\\Entities\\Identificacion.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Desarrollos cmina\\Integraciones\\ApiIntegraciones\\Integraciones.Domain\\Entities\\Identificacion.cs",
+              "ToolTip": "C:\\Desarrollos cmina\\Integraciones\\ApiIntegraciones\\Integraciones.Domain\\Entities\\Identificacion.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\Desarrollos cmina\\Integraciones\\ApiIntegraciones\\Integraciones.Domain\\Entities\\Identificacion.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABkAAAAkAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T01:17:26.963Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "IdentificacionSevice.cs",
+              "DocumentMoniker": "C:\\Desarrollos cmina\\Integraciones\\ApiIntegraciones\\Integraciones.Application\\Services\\IdentificacionSevice.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Desarrollos cmina\\Integraciones\\ApiIntegraciones\\Integraciones.Application\\Services\\IdentificacionSevice.cs",
+              "ToolTip": "C:\\Desarrollos cmina\\Integraciones\\ApiIntegraciones\\Integraciones.Application\\Services\\IdentificacionSevice.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\Desarrollos cmina\\Integraciones\\ApiIntegraciones\\Integraciones.Application\\Services\\IdentificacionSevice.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T01:52:42.236Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "Identificacion.cs",
+              "DocumentMoniker": "C:\\Desarrollos cmina\\Integraciones\\ApiIntegraciones\\Integraciones.Application\\DTOs\\Identificacion.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Desarrollos cmina\\Integraciones\\ApiIntegraciones\\Integraciones.Application\\DTOs\\Identificacion.cs",
+              "ToolTip": "C:\\Desarrollos cmina\\Integraciones\\ApiIntegraciones\\Integraciones.Application\\DTOs\\Identificacion.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\Desarrollos cmina\\Integraciones\\ApiIntegraciones\\Integraciones.Application\\DTOs\\Identificacion.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACMAAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T08:49:25.497Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "ErrorDto.cs",
+              "DocumentMoniker": "C:\\Desarrollos cmina\\Integraciones\\ApiIntegraciones\\Integraciones.Application\\DTOs\\ErrorDto.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Desarrollos cmina\\Integraciones\\ApiIntegraciones\\Integraciones.Application\\DTOs\\ErrorDto.cs",
+              "ToolTip": "C:\\Desarrollos cmina\\Integraciones\\ApiIntegraciones\\Integraciones.Application\\DTOs\\ErrorDto.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\Desarrollos cmina\\Integraciones\\ApiIntegraciones\\Integraciones.Application\\DTOs\\ErrorDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T03:09:21.062Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "LoginResponse.cs",
+              "DocumentMoniker": "C:\\Desarrollos cmina\\Integraciones\\ApiIntegraciones\\Integraciones.Application\\DTOs\\LoginResponse.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Desarrollos cmina\\Integraciones\\ApiIntegraciones\\Integraciones.Application\\DTOs\\LoginResponse.cs",
+              "ToolTip": "C:\\Desarrollos cmina\\Integraciones\\ApiIntegraciones\\Integraciones.Application\\DTOs\\LoginResponse.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\Desarrollos cmina\\Integraciones\\ApiIntegraciones\\Integraciones.Application\\DTOs\\LoginResponse.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAAAAAAsAAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T17:42:03.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "JwtTokenService.cs",
+              "DocumentMoniker": "C:\\Desarrollos cmina\\Integraciones\\ApiIntegraciones\\Integraciones.Infrastructure\\Auth\\JwtTokenService.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Desarrollos cmina\\Integraciones\\ApiIntegraciones\\Integraciones.Infrastructure\\Auth\\JwtTokenService.cs",
+              "ToolTip": "C:\\Desarrollos cmina\\Integraciones\\ApiIntegraciones\\Integraciones.Infrastructure\\Auth\\JwtTokenService.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\Desarrollos cmina\\Integraciones\\ApiIntegraciones\\Integraciones.Infrastructure\\Auth\\JwtTokenService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABoAAAA0AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T19:20:21.384Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "C:\\Desarrollos cmina\\Integraciones\\ApiIntegraciones\\Integraciones.Application\\DTOs\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Desarrollos cmina\\Integraciones\\ApiIntegraciones\\Integraciones.Application\\DTOs\\LoginRequest.cs",
+              "ToolTip": "C:\\Desarrollos cmina\\Integraciones\\ApiIntegraciones\\Integraciones.Application\\DTOs\\LoginRequest.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\Desarrollos cmina\\Integraciones\\ApiIntegraciones\\Integraciones.Application\\DTOs\\LoginRequest.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T09:45:58.214Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "Integraciones.Application.csproj",
+              "DocumentMoniker": "C:\\Desarrollos cmina\\Integraciones\\ApiIntegraciones\\Integraciones.Application\\Integraciones.Application.csproj",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Desarrollos cmina\\Integraciones\\ApiIntegraciones\\Integraciones.Application\\Integraciones.Application.csproj",
+              "ToolTip": "C:\\Desarrollos cmina\\Integraciones\\ApiIntegraciones\\Integraciones.Application\\Integraciones.Application.csproj",
+              "RelativeToolTip": "..\\..\\..\\..\\Desarrollos cmina\\Integraciones\\ApiIntegraciones\\Integraciones.Application\\Integraciones.Application.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-25T18:09:27.276Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "IdentificacionSevice.cs",
+              "DocumentMoniker": "C:\\Desarrollos cmina\\API\\ApiIntegraciones\\Integraciones.Application\\Services\\IdentificacionSevice.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Desarrollos cmina\\API\\ApiIntegraciones\\Integraciones.Application\\Services\\IdentificacionSevice.cs",
+              "ToolTip": "C:\\Desarrollos cmina\\API\\ApiIntegraciones\\Integraciones.Application\\Services\\IdentificacionSevice.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\Desarrollos cmina\\API\\ApiIntegraciones\\Integraciones.Application\\Services\\IdentificacionSevice.cs",
+              "ViewState": "AQIAABIAAAAAAAAAAAAkwDAAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T19:15:26.387Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "C:\\Desarrollos cmina\\API\\ApiIntegraciones\\Integraciones.Application\\DTOs\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Desarrollos cmina\\API\\ApiIntegraciones\\Integraciones.Application\\DTOs\\LoginRequest.cs",
+              "ToolTip": "C:\\Desarrollos cmina\\API\\ApiIntegraciones\\Integraciones.Application\\DTOs\\LoginRequest.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\Desarrollos cmina\\API\\ApiIntegraciones\\Integraciones.Application\\DTOs\\LoginRequest.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T02:28:48.379Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "LoginResponse.cs",
+              "DocumentMoniker": "C:\\Desarrollos cmina\\API\\ApiIntegraciones\\Integraciones.Application\\DTOs\\LoginResponse.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Desarrollos cmina\\API\\ApiIntegraciones\\Integraciones.Application\\DTOs\\LoginResponse.cs",
+              "ToolTip": "C:\\Desarrollos cmina\\API\\ApiIntegraciones\\Integraciones.Application\\DTOs\\LoginResponse.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\Desarrollos cmina\\API\\ApiIntegraciones\\Integraciones.Application\\DTOs\\LoginResponse.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T02:28:50.173Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "IntegracionesContext.cs",
+              "DocumentMoniker": "C:\\Desarrollos cmina\\API\\ApiIntegraciones\\Integraciones.Infrastructure\\Persistence\\IntegracionesContext.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Desarrollos cmina\\API\\ApiIntegraciones\\Integraciones.Infrastructure\\Persistence\\IntegracionesContext.cs",
+              "ToolTip": "C:\\Desarrollos cmina\\API\\ApiIntegraciones\\Integraciones.Infrastructure\\Persistence\\IntegracionesContext.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\Desarrollos cmina\\API\\ApiIntegraciones\\Integraciones.Infrastructure\\Persistence\\IntegracionesContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAB0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T16:41:50.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "Identificacion.cs",
+              "DocumentMoniker": "C:\\Desarrollos cmina\\API\\ApiIntegraciones\\Integraciones.Domain\\Entities\\Identificacion.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Desarrollos cmina\\API\\ApiIntegraciones\\Integraciones.Domain\\Entities\\Identificacion.cs",
+              "ToolTip": "C:\\Desarrollos cmina\\API\\ApiIntegraciones\\Integraciones.Domain\\Entities\\Identificacion.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\Desarrollos cmina\\API\\ApiIntegraciones\\Integraciones.Domain\\Entities\\Identificacion.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAArwB0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T16:12:23.618Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "Identificacion.cs",
+              "DocumentMoniker": "C:\\Desarrollos cmina\\API\\ApiIntegraciones\\Integraciones.Application\\DTOs\\Identificacion.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Desarrollos cmina\\API\\ApiIntegraciones\\Integraciones.Application\\DTOs\\Identificacion.cs",
+              "ToolTip": "C:\\Desarrollos cmina\\API\\ApiIntegraciones\\Integraciones.Application\\DTOs\\Identificacion.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\Desarrollos cmina\\API\\ApiIntegraciones\\Integraciones.Application\\DTOs\\Identificacion.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T16:08:56.207Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "CriteriosConsulta.cs",
+              "DocumentMoniker": "C:\\Desarrollos cmina\\API\\ApiIntegraciones\\Integraciones.Application\\DTOs\\CriteriosConsulta.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Desarrollos cmina\\API\\ApiIntegraciones\\Integraciones.Application\\DTOs\\CriteriosConsulta.cs",
+              "ToolTip": "C:\\Desarrollos cmina\\API\\ApiIntegraciones\\Integraciones.Application\\DTOs\\CriteriosConsulta.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\Desarrollos cmina\\API\\ApiIntegraciones\\Integraciones.Application\\DTOs\\CriteriosConsulta.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T16:04:44.85Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "IIdentificacionService.cs",
+              "DocumentMoniker": "C:\\Desarrollos cmina\\API\\ApiIntegraciones\\Integraciones.Application\\Interfaces\\IIdentificacionService.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Desarrollos cmina\\API\\ApiIntegraciones\\Integraciones.Application\\Interfaces\\IIdentificacionService.cs",
+              "ToolTip": "C:\\Desarrollos cmina\\API\\ApiIntegraciones\\Integraciones.Application\\Interfaces\\IIdentificacionService.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\Desarrollos cmina\\API\\ApiIntegraciones\\Integraciones.Application\\Interfaces\\IIdentificacionService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-22T16:46:59.828Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
